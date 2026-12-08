@@ -1,0 +1,62 @@
+# 手動用語集（英語<TAB>日本語）。最優先で使われます。大文字小文字は区別せず、単語単位で一致したものを置換します。
+# ここに書いた訳語は翻訳時に強制的に使われるため、表記揺れが起きません。行頭 # はコメント。
+# 長い語から順に一致させます（「Test Chambers」は「Chambers」より先）。
+#
+# 会社・人物
+PTi Systems	PTi システムズ
+PTi Resolutions	PTi リゾリューションズ
+PTi's	PTi の
+PTi	PTi
+Stealth Inc	ステルス・インク
+Colin	コリン
+Malcolm	マルコム
+# 敵・仕掛け
+Clobots	クローボット
+Clobot	クローボット
+Seekers	シーカー
+Seeker	シーカー
+Sentinels	センチネル
+Sentinel	センチネル
+Sentry	セントリー
+Patroller	パトローラー
+Turrets	タレット
+Containment Fields	封じ込めフィールド
+Containment Field	封じ込めフィールド
+Pressure Switch	感圧スイッチ
+Test Chambers	テストチャンバー
+Test Chamber	テストチャンバー
+Chambers	チャンバー
+Chamber	チャンバー
+Terminals	端末
+Terminal	端末
+Helix	ヘリックス
+# 装備
+Jack Boy	ジャックボーイ
+Inflate-a-Mate	インフレート・ア・メイト
+Me Too	ミートゥー
+Adventure Light	アドベンチャーライト
+Camouflage Suit	迷彩スーツ
+Holographic Decoy	ホログラフィック・デコイ
+Sonic Decoy	ソニック・デコイ
+Anti-Light	アンチライト
+Teleporters	テレポーター
+Teleporter	テレポーター
+# 主人公たち
+Clones	クローン
+Clone	クローン
+Hacker	ハッカー
+# メニュー
+Level Editor	レベルエディター
+Community Levels	コミュニティレベル
+Friends' Levels	フレンドのレベル
+Offline Mode	オフラインモード
+Main Menu	メインメニュー
+Leaderboards	リーダーボード
+Leaderboard	リーダーボード
+Checkpoint	チェックポイント
+Miiverse	Miiverse
+Equipment	装備
+Gadgets	ガジェット
+Gadget	ガジェット
+Outfits	衣装
+Outfit	衣装

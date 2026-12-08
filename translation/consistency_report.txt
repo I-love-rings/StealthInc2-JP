@@ -1,0 +1,10 @@
+■ カタカナ語の表記揺れ候補（0 組）
+   ※ normalize_ja.tsv に「揺れた表記<TAB>正しい表記」を追加すると一括統一できます
+
+■ 用語集の訳語が使われていない訳文（0 件）
+
+■ 英単語が残っている訳文（2 件。PTi などの固有名詞なら問題なし）
+  COMMUNITYMENU_REPORT : SELECT でレベルを報告
+  UI_COMMUNITY_COMMENTS : Miiverse のコメントを表示
+
+■ 未訳（0 件）

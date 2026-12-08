@@ -1,0 +1,1526 @@
+# Stealth Inc 2 日本語化パッチ 訳文（キー<TAB>日本語）。tools/build_patch.py が作る。
+AREA_01	PTi  複 合 施 設
+AREA_02	ク ロー ン 研 究 所
+AREA_03	ロ ボッ ト 工 場
+AREA_04	セ キュ リ ティ ゾー ン
+AREA_05	ス ク ラッ プ 置 き 場
+AREA_06	ク ロー ン 地 下 牢
+COMMUNITYMENU_BY	作 者:
+COMMUNITYMENU_FAVOURITE	お 気 に 入 り
+COMMUNITYMENU_FILTER	絞 り 込 み
+COMMUNITYMENU_FILTER_ALL	す べ て
+COMMUNITYMENU_FILTER_FAVOURITE	お 気 に 入 り
+COMMUNITYMENU_FILTER_PHRASE	絞 り 込 み 条 件
+COMMUNITYMENU_FILTER_PHRASE_BODY	絞 り 込 む 語 句 を 入 力 し て く だ さ い:
+COMMUNITYMENU_LOADING	コ ミュ ニ ティ レ ベ ル を 読 み 込 み 中
+COMMUNITYMENU_PLAY	プ レ イ
+COMMUNITYMENU_PREVIOUS	前 へ
+COMMUNITYMENU_REPORT	SELECT  で レ ベ ル を 報 告
+COMMUNITYMENU_SORT	並 べ 替 え
+COMMUNITYMENU_SORTBYDOWNLOAD	ダ ウ ン ロー ド 順
+COMMUNITYMENU_SORTBYNAME	レ ベ ル 名 順
+COMMUNITYMENU_SORTBYRATING	評 価 順
+COMMUNITYMENU_SUBTITLE	[  コ ミュ ニ ティ レ ベ ル ]
+CUTSCENE_1_SUBTITLE_001	マ ル コ ム・ オ ル ダー マ ン
+CUTSCENE_1_SUBTITLE_002	PTi  リ ゾ リュー ショ ン ズ  品 質 管 理 主 任
+CUTSCENE_1_SUBTITLE_003	そ ろ そ ろ 退 勤 の 時 間 か…
+CUTSCENE_1_SUBTITLE_004	今 月 の 成 績 は ど う か な？
+CUTSCENE_1_SUBTITLE_005	僅 差 に 見 せ て やっ て い る ん だ、 コ リ ン は 感 謝 す べ き だ な
+CUTSCENE_1_SUBTITLE_006	だ が… 身 の 程 は わ き ま え て も ら わ な い と
+CUTSCENE_1_SUBTITLE_007	あ る べ き 秩 序 を 取 り 戻 す 時 だ
+CUTSCENE_2_SUBTITLE_001	そ… そ ん な…
+CUTSCENE_2_SUBTITLE_002	ま だ  2  位 だ と！
+CUTSCENE_2_SUBTITLE_003	く そっ！
+CUTSCENE_2_SUBTITLE_004	マ ル コ ム！ も う 帰 る 時 間 だ ぞ！
+CUTSCENE_2_SUBTITLE_005	は い、 す ぐ 終 わ り ま す！
+CUTSCENE_2_SUBTITLE_006	ま た 明 日、 ボ ス！
+CUTSCENE_3_SUBTITLE_001	うー ん… こ れ は ま ず い
+CUTSCENE_3_SUBTITLE_002	こ い つ で ど う やっ て コ リ ン に 勝 て と い う ん だ？
+CUTSCENE_3_SUBTITLE_003	一 方、 施 設 の ど こ か で…
+CUTSCENE_4_SUBTITLE_001	うー ん…
+CUTSCENE_4_SUBTITLE_002	手 に 負 え な く なっ て き た ぞ
+CUTSCENE_5_SUBTITLE_001	ど う やっ て こ こ に 入っ た？
+CUTSCENE_5_SUBTITLE_002	ぐ ぬ ぬ…
+CUTSCENE_5_SUBTITLE_003	近 寄 る な！！！
+CUTSCENE_5_SUBTITLE_004	だ が…
+CUTSCENE_5_SUBTITLE_005	… お 前 は…
+CUTSCENE_5_SUBTITLE_006	… た だ の…
+CUTSCENE_5_SUBTITLE_007	… ちっ ぽ け な…
+CUTSCENE_5_SUBTITLE_008	… ク ロー ン だ！！
+CUTSCENE_5_SUBTITLE_009	ぐ わ あっ！
+CUTSCENE_5_SUBTITLE_010	ん？
+CUTSCENE_5_SUBTITLE_011	こ れ は 何 だ？
+CUTSCENE_5_SUBTITLE_012	や つ ら は そ こ に い る の か？
+CUTSCENE_5_SUBTITLE_013	面 白 い…
+CUTSCENE_6_SUBTITLE_001	い い か、 コ リ ン…
+CUTSCENE_6_SUBTITLE_002	… こ れ が 私 と お 前 の 違 い だ
+CUTSCENE_6_SUBTITLE_003	一 方 は、 ど ん な 手 で も 使 う
+CUTSCENE_6_SUBTITLE_004	勝 利 を つ か む た め な ら な
+CUTSCENE_6_SUBTITLE_005	ど ん な 犠 牲 を 払 お う と も！
+CUTSCENE_6_SUBTITLE_006	そ し て お 前 だ、 強 情 な ちっ ぽ け な 被 験 体…
+CUTSCENE_6_SUBTITLE_007	… こ い つ ら を 相 手 に ど う す る か 見 せ て も ら お う…
+CUTSCENE_6_SUBTITLE_008	私 の ク ロー ボッ ト だ！
+CUTSCENE_8_SUBTITLE_001	ぐ わっ！
+CUTSCENE_8_SUBTITLE_002	や め ろ！ 来 る な！
+CUTSCENE_8_SUBTITLE_003	下 が れ！ 警 告 し た ぞ！
+CUTSCENE_8_SUBTITLE_004	や め ろ！ 触 る な！
+CUTSCENE_8_SUBTITLE_005	う ぐっ！ 誰 か 助 け て く れ！
+CUTSCENE_8_SUBTITLE_006	触 ら れ て る、 う えっ…
+CUTSCENE_8_SUBTITLE_007	う う… こ こ は ど こ だ？
+CUTSCENE_8_SUBTITLE_008	ぐ すっ… ぐ すっ…
+CUTSCENE_8_SUBTITLE_009	コ リ ン… 助 け て…
+CUTSCENE_SKIP_MSG	[START]  で ス キッ プ
+CUTSCENE_SKIP_MSG_KB	Ⅰ  で ス キッ プ
+EDITOR_ALERT	注 意
+EDITOR_AREYOUSURE	よ ろ し い で す か？
+EDITOR_COLOUR	色 を 選 択
+EDITOR_CREATEDECAL1	デ カー ル  1
+EDITOR_CREATEDECAL1_00	デ カー ル  1
+EDITOR_CREATEDECAL1_01	デ カー ル  2
+EDITOR_CREATEDECAL1_02	デ カー ル  3
+EDITOR_CREATEDECAL1_03	デ カー ル  4
+EDITOR_CREATEDECAL1_04	デ カー ル  5
+EDITOR_CREATEDECAL1_05	デ カー ル  6
+EDITOR_CREATEDECAL1_06	デ カー ル  7
+EDITOR_CREATEDECAL1_07	デ カー ル  8
+EDITOR_CREATEDECAL1_08	デ カー ル  9
+EDITOR_CREATEDECAL1_09	デ カー ル  10
+EDITOR_CREATEDECAL1_10	デ カー ル  11
+EDITOR_CREATEDECAL1_11	デ カー ル  12
+EDITOR_CREATEDECAL2	デ カー ル  2
+EDITOR_CREATEDECAL2_00	デ カー ル  1
+EDITOR_CREATEDECAL2_01	デ カー ル  2
+EDITOR_CREATEDECAL2_02	デ カー ル  3
+EDITOR_CREATEDECAL2_03	デ カー ル  4
+EDITOR_CREATEDECAL2_04	デ カー ル  5
+EDITOR_CREATEDECAL2_05	デ カー ル  6
+EDITOR_CREATEDECAL2_06	デ カー ル  7
+EDITOR_CREATEDECAL2_07	デ カー ル  8
+EDITOR_CREATEDECAL2_08	デ カー ル  9
+EDITOR_CREATEDECAL2_09	デ カー ル  10
+EDITOR_CREATEDECAL2_10	デ カー ル  11
+EDITOR_CREATEDECAL2_11	デ カー ル  12
+EDITOR_CREATEDECAL3	デ カー ル  3
+EDITOR_CREATEDECAL3_00	デ カー ル  1
+EDITOR_CREATEDECAL3_01	デ カー ル  2
+EDITOR_CREATEDECAL3_02	デ カー ル  3
+EDITOR_CREATEDECAL3_03	デ カー ル  4
+EDITOR_CREATEDECAL3_04	デ カー ル  5
+EDITOR_CREATEDECAL3_05	デ カー ル  6
+EDITOR_CREATEDECAL3_06	デ カー ル  7
+EDITOR_CREATEDECAL3_07	デ カー ル  8
+EDITOR_CREATEDECAL3_08	デ カー ル  9
+EDITOR_CREATEDECAL3_09	デ カー ル  10
+EDITOR_CREATEDECAL3_10	デ カー ル  11
+EDITOR_CREATEDECAL3_11	デ カー ル 消 去
+EDITOR_CREATEENEMY	敵 と 危 険 物
+EDITOR_CREATEENEMY_ALARMBOT	ア ラー ム ボッ ト
+EDITOR_CREATEENEMY_BLINDTURRET	ブ ラ イ ン ド タ レッ ト
+EDITOR_CREATEENEMY_BOMBBOT	ボ ム ボッ ト
+EDITOR_CREATEENEMY_BUZZSAW	回 転 ノ コ ギ リ
+EDITOR_CREATEENEMY_LASERBEAM	レー ザー ビー ム
+EDITOR_CREATEENEMY_PATROLLER	パ ト ロー ラー
+EDITOR_CREATEENEMY_ROBOT	ロ ボッ ト
+EDITOR_CREATEENEMY_SEEKER	シー カー
+EDITOR_CREATEENEMY_SENTINEL	セ ン チ ネ ル
+EDITOR_CREATEENEMY_SLIDER	ス ラ イ ダー
+EDITOR_CREATEENEMY_TURRET	タ レッ ト
+EDITOR_CREATELIGHT	ラ イ ト
+EDITOR_CREATELIGHT_AREA	エ リ ア ラ イ ト
+EDITOR_CREATELIGHT_AREANOSHADOW	エ リ ア ラ イ ト （影 な し）
+EDITOR_CREATELIGHT_DECORATIVE	装 飾
+EDITOR_CREATELIGHT_SPOT	ス ポッ ト ラ イ ト
+EDITOR_CREATELIGHT_SPOTNOSHADOW	ス ポッ ト ラ イ ト （影 な し）
+EDITOR_CREATELIGHT_SUNLIGHT	日 光
+EDITOR_CREATELOGIC	ロ ジッ ク
+EDITOR_CREATELOGIC_ANDGATE	AND  ゲー ト
+EDITOR_CREATELOGIC_AREATRIGGER	ト リ ガー エ リ ア
+EDITOR_CREATELOGIC_CHECKPOINT	チェッ ク ポ イ ン ト ト リ ガー
+EDITOR_CREATELOGIC_EXIT	出 口
+EDITOR_CREATELOGIC_ORGATE	OR  ゲー ト
+EDITOR_CREATELOGIC_SECRETPANEL	隠 し パ ネ ル
+EDITOR_CREATELOGIC_START	ス ター ト 地 点
+EDITOR_CREATELOGIC_TIMER	タ イ マー
+EDITOR_CREATEOBJECT	ゲー ム オ ブ ジェ ク ト  1
+EDITOR_CREATEOBJECT2	ゲー ム オ ブ ジェ ク ト  2
+EDITOR_CREATEOBJECT_CAMERA	監 視 カ メ ラ
+EDITOR_CREATEOBJECT_COLLISION	当 た り 判 定
+EDITOR_CREATEOBJECT_CONTAINMENT	封 じ 込 め フィー ル ド
+EDITOR_CREATEOBJECT_DOOR	扉
+EDITOR_CREATEOBJECT_ENEMYOVERCHARGER	敵 オー バー チャー ジャー
+EDITOR_CREATEOBJECT_EXPLOSIVE	爆 発 物
+EDITOR_CREATEOBJECT_FAN	ファ ン
+EDITOR_CREATEOBJECT_LASERSWITCH	レー ザー ス イッ チ
+EDITOR_CREATEOBJECT_MOVEBLOCK	動 か せ る ブ ロッ ク
+EDITOR_CREATEOBJECT_MOVPLATFORM	移 動 床
+EDITOR_CREATEOBJECT_MOVPLATNODE	移 動 床 の ノー ド
+EDITOR_CREATEOBJECT_NIGHTLIGHTSWITCH	ナ イ ト ラ イ ト ス イッ チ
+EDITOR_CREATEOBJECT_PORTAL	ポー タ ル
+EDITOR_CREATEOBJECT_PRESSSWITCH	感 圧 ス イッ チ
+EDITOR_CREATEOBJECT_SENSORBEAM	セ ン サー ビー ム
+EDITOR_CREATEOBJECT_SOLARSWITCH	ソー ラー ス イッ チ
+EDITOR_CREATEOBJECT_STEAM	蒸 気
+EDITOR_CREATEOBJECT_STEAMGRILL	蒸 気 グ リ ル
+EDITOR_CREATEOBJECT_SWITCH	ス イッ チ
+EDITOR_CREATEOBJECT_TERMINAL	端 末
+EDITOR_CREATETILE1	タ イ ル  1
+EDITOR_CREATETILE1_00	タ イ ル  1
+EDITOR_CREATETILE1_01	タ イ ル  2
+EDITOR_CREATETILE1_02	タ イ ル  3
+EDITOR_CREATETILE1_03	タ イ ル  4
+EDITOR_CREATETILE1_04	タ イ ル  5
+EDITOR_CREATETILE1_05	タ イ ル  6
+EDITOR_CREATETILE1_06	タ イ ル  7
+EDITOR_CREATETILE1_07	タ イ ル  8
+EDITOR_CREATETILE1_08	タ イ ル  9
+EDITOR_CREATETILE1_09	タ イ ル  10
+EDITOR_CREATETILE1_10	タ イ ル  11
+EDITOR_CREATETILE1_11	タ イ ル  12
+EDITOR_CREATETILE2	タ イ ル  2
+EDITOR_CREATETILE2_00	タ イ ル  1
+EDITOR_CREATETILE2_01	タ イ ル  2
+EDITOR_CREATETILE2_02	タ イ ル  3
+EDITOR_CREATETILE2_03	タ イ ル  4
+EDITOR_CREATETILE2_04	タ イ ル  5
+EDITOR_CREATETILE2_05	タ イ ル  6
+EDITOR_CREATETILE2_06	タ イ ル  7
+EDITOR_CREATETILE2_07	タ イ ル  8
+EDITOR_CREATETILE2_08	タ イ ル  9
+EDITOR_CREATETILE2_09	タ イ ル  10
+EDITOR_CREATETILE2_10	タ イ ル  11
+EDITOR_CREATETILE2_11	タ イ ル  12
+EDITOR_CREATETILE3	タ イ ル  3
+EDITOR_CREATETILE3_00	タ イ ル  1
+EDITOR_CREATETILE3_01	タ イ ル  2
+EDITOR_CREATETILE3_02	タ イ ル  3
+EDITOR_CREATETILE3_03	タ イ ル  4
+EDITOR_CREATETILE3_04	タ イ ル  5
+EDITOR_CREATETILE3_05	タ イ ル  6
+EDITOR_CREATETILE3_06	タ イ ル  7
+EDITOR_CREATETILE3_07	タ イ ル  8
+EDITOR_CREATETILE3_08	タ イ ル  9
+EDITOR_CREATETILE3_09	タ イ ル  10
+EDITOR_CREATETILE3_10	タ イ ル  11
+EDITOR_CREATETILE3_11	タ イ ル を 消 去
+EDITOR_DECORATIVELIGHT	装 飾 ラ イ ト を 選 択
+EDITOR_EMPTYSLOT	空 き ス ロッ ト
+EDITOR_HELP_1_KB	ℽ  オ ブ ジェ ク ト メ ニュー
+EDITOR_HELP_2_KB	⅃  レ イ ヤー メ ニュー
+EDITOR_HELP_3_KB	℠  エ ディ ター メ ニュー
+EDITOR_HELP_4_KB	ⅉ  で 回 転
+EDITOR_HELP_5_KB	マ ウ ス ホ イー ル で サ イ ズ 変 更
+EDITOR_HELP_6_KB	Ⅲ  ＋ マ ウ ス ホ イー ル で 縦 に サ イ ズ 変 更
+EDITOR_LAYER_CAMERA	監 視 カ メ ラ
+EDITOR_LAYER_COLLISION	当 た り 判 定
+EDITOR_LAYER_HAZARDS	敵 と 危 険 物
+EDITOR_LAYER_LIGHT	ラ イ ト
+EDITOR_LAYER_MOVINGPLATFORM	移 動 床
+EDITOR_LAYER_SECRETPANEL	隠 し パ ネ ル
+EDITOR_LAYER_TILES	タ イ ル
+EDITOR_LAYER_TIMERSWITCHES	タ イ マー と ス イッ チ
+EDITOR_LAYER_TRIGGER	ロ ジッ ク と ト リ ガー
+EDITOR_LEVELNAME_BODY	レ ベ ル の 名 前 を 入 力 し て く だ さ い:
+EDITOR_LEVELSIZE	レ ベ ル の サ イ ズ
+EDITOR_LINKING	リ ン ク
+EDITOR_LOAD	読 み 込 む
+EDITOR_PRIMARYCONTROLS	操 作 方 法
+EDITOR_PRIMARYTOOLTIP	₼  長 押 し で ショー ト カッ ト を 表 示
+EDITOR_PRIMARY_CIRCLE	選 択 解 除
+EDITOR_PRIMARY_CROSS	選 択
+EDITOR_PRIMARY_DPAD	メ ニュー を 見 る
+EDITOR_PRIMARY_L1	ショー ト カッ ト （長 押 し）
+EDITOR_PRIMARY_LSTICK	カー ソ ル 移 動
+EDITOR_PRIMARY_R1	オ ン  /  オ フ 切 り 替 え
+EDITOR_PRIMARY_RSTICK	カ メ ラ 移 動
+EDITOR_PRIMARY_SQUARE	オ ブ ジェ ク ト メ ニュー
+EDITOR_PRIMARY_START	エ ディ ター メ ニュー
+EDITOR_PRIMARY_TRIANGLE	レ イ ヤー メ ニュー
+EDITOR_PROMPT_CANCEL	キャ ン セ ル
+EDITOR_PROMPT_DELETE	こ の レ ベ ル の セー ブ デー タ を 削 除 し て も よ ろ し い で す か？
+EDITOR_PROMPT_OBJECTLIMIT	オ ブ ジェ ク ト の 上 限 に 達 し ま し た。
+EDITOR_PROMPT_OBJECTTYPELIMIT	こ の タ イ プ の オ ブ ジェ ク ト は も う 配 置 で き ま せ ん。
+EDITOR_PROMPT_OK	OK
+EDITOR_PROMPT_OVERWRITE	こ の レ ベ ル の セー ブ デー タ を 上 書 き し て も よ ろ し い で す か？
+EDITOR_PROMPT_RESIZE	レ ベ ル の サ イ ズ を 変 更 し ま す か？ 新 し い サ イ ズ の 外 に あ る オ ブ ジェ ク ト は す べ て 削 除 さ れ ま す。
+EDITOR_PROMPT_STARTPOS	こ の レ ベ ル を プ レ イ す る に は、 ス ター ト 地 点 を 置 く 必 要 が あ り ま す。
+EDITOR_PROMPT_UNSAVED	現 在 の レ ベ ル は 保 存 さ れ て い ま せ ん。 本 当 に 続 行 し ま す か？
+EDITOR_PROMPT_UPLOAD	アッ プ ロー ド し ま す か？
+EDITOR_PROMPT_UPLOADING	アッ プ ロー ド 中…
+EDITOR_PROMPT_UPLOAD_BLOCKED	エ ラー コー ド:  SB42034
+EDITOR_PROMPT_UPLOAD_FAIL	アッ プ ロー ド に 失 敗 し ま し た。
+EDITOR_PROMPT_UPLOAD_FAIL_EXIT	レ ベ ル に 「出 口」 が あ り ま せ ん。
+EDITOR_PROMPT_UPLOAD_FAIL_FILENAME	レ ベ ル に 「名 前」 を 付 け て く だ さ い。
+EDITOR_PROMPT_UPLOAD_FAIL_LIGHTS	レ ベ ル に 「ラ イ ト」 が 置 か れ て い ま せ ん。
+EDITOR_PROMPT_UPLOAD_FAIL_OBJECTS	レ ベ ル に 「オ ブ ジェ ク ト」 が あ ま り 置 か れ て い ま せ ん。
+EDITOR_PROMPT_UPLOAD_FAIL_OFFENSIVE	レ ベ ル に 別 の 「名 前」 を 付 け て く だ さ い。
+EDITOR_PROMPT_UPLOAD_FAIL_START	レ ベ ル に 「ス ター ト 地 点」 が あ り ま せ ん。
+EDITOR_PROMPT_UPLOAD_FAIL_TILED	レ ベ ル に 「タ イ ル」 が 貼 ら れ て い な い よ う で す。
+EDITOR_PROMPT_UPLOAD_SUCCESS	アッ プ ロー ド し ま し た。
+EDITOR_PROMPT_YES	は い
+EDITOR_SAVE	保 存
+EDITOR_SECONDARYCONTROLS	ショー ト カッ ト
+EDITOR_SECONDARYTOOLTIP	₼  を 離 す と 操 作 方 法 を 表 示
+EDITOR_SECONDARYTOOLTIP_KB	₼  を 離 す と 操 作 方 法 を 表 示
+EDITOR_SECONDARY_CIRCLE	や り 直 す
+EDITOR_SECONDARY_CROSS	重 な り を 選 択
+EDITOR_SECONDARY_DDOWN	リ ン ク  3
+EDITOR_SECONDARY_DLEFT	リ ン ク  4
+EDITOR_SECONDARY_DRIGHT	リ ン ク  2
+EDITOR_SECONDARY_DUP	リ ン ク  1
+EDITOR_SECONDARY_L1	長 押 し 中
+EDITOR_SECONDARY_LSTICK	回 転
+EDITOR_SECONDARY_R1	レ ベ ル を プ レ イ  /  編 集
+EDITOR_SECONDARY_RSTICK	拡 大 縮 小
+EDITOR_SECONDARY_SQUARE	元 に 戻 す
+EDITOR_SECONDARY_TRIANGLE	ク イッ ク セー ブ
+EDITOR_SETTINGS	設 定
+EDITOR_SETTINGS_ABSOLUTEOFF	絶 対 指 定:  オ フ
+EDITOR_SETTINGS_ABSOLUTEON	絶 対 指 定:  オ ン
+EDITOR_SETTINGS_ADDNODE	ノー ド を 追 加
+EDITOR_SETTINGS_CHOOSECOLOUR	色 を 選 択
+EDITOR_SETTINGS_CHOOSESPRITE	ス プ ラ イ ト を 選 択
+EDITOR_SETTINGS_COLOUR0	ビー ズ ワッ ク ス イ エ ロー
+EDITOR_SETTINGS_COLOUR1	シ フォ ン イ エ ロー
+EDITOR_SETTINGS_COLOUR10	シ ン ド バッ ド ブ ルー
+EDITOR_SETTINGS_COLOUR11	コ ロ ン ビ ア ブ ルー
+EDITOR_SETTINGS_COLOUR12	エ レ ク ト リッ ク ブ ルー
+EDITOR_SETTINGS_COLOUR13	シー ガ ル ブ ルー
+EDITOR_SETTINGS_COLOUR14	ツィ ン ワ ル ド 石 レッ ド
+EDITOR_SETTINGS_COLOUR15	モ ナ リ ザ レッ ド
+EDITOR_SETTINGS_COLOUR16	デ ン ジャー レッ ド
+EDITOR_SETTINGS_COLOUR17	ラ ベ ン ダー バ イ オ レッ ト
+EDITOR_SETTINGS_COLOUR18	ホ ワ イ ト
+EDITOR_SETTINGS_COLOUR19	マ ティ ス ブ ルー
+EDITOR_SETTINGS_COLOUR2	ウォー ム オ レ ン ジ
+EDITOR_SETTINGS_COLOUR20	グ レー ド グ リー ン
+EDITOR_SETTINGS_COLOUR21	メ タ ル イ エ ロー
+EDITOR_SETTINGS_COLOUR22	サ ン セッ ト レッ ド
+EDITOR_SETTINGS_COLOUR3	ラ ジャー オ レ ン ジ
+EDITOR_SETTINGS_COLOUR4	パ ン チョ オ レ ン ジ
+EDITOR_SETTINGS_COLOUR5	オ リー ブ グ リー ン
+EDITOR_SETTINGS_COLOUR6	カ メ オ ブ ラ ウ ン
+EDITOR_SETTINGS_COLOUR7	タ ス ク グ リー ン
+EDITOR_SETTINGS_COLOUR8	マ ダ ン グ リー ン
+EDITOR_SETTINGS_COLOUR9	ス ノー ド リ フ ト グ レー
+EDITOR_SETTINGS_DECLIGHTROT0	回 転:  0  度
+EDITOR_SETTINGS_DECLIGHTROT180	回 転:  180  度
+EDITOR_SETTINGS_DECLIGHTROT270	回 転:  270  度
+EDITOR_SETTINGS_DECLIGHTROT90	回 転:  90  度
+EDITOR_SETTINGS_DECORATIVE0	ラ イ ト  1
+EDITOR_SETTINGS_DECORATIVE1	ラ イ ト  2
+EDITOR_SETTINGS_DECORATIVE2	ラ イ ト  3
+EDITOR_SETTINGS_DECORATIVE3	ラ イ ト  4
+EDITOR_SETTINGS_DECORATIVE4	ラ イ ト  5
+EDITOR_SETTINGS_DECORATIVE5	ラ イ ト  6
+EDITOR_SETTINGS_DECORATIVE6	ラ イ ト  7
+EDITOR_SETTINGS_DECORATIVE7	ラ イ ト  8
+EDITOR_SETTINGS_ENEMYOVERCHARGE_REGULAR	通 常
+EDITOR_SETTINGS_ENEMYOVERCHARGE_SUPER	スー パー
+EDITOR_SETTINGS_EQUIP_NONE	装 備:  な し
+EDITOR_SETTINGS_FACELEFT	向 き:  左
+EDITOR_SETTINGS_FACERIGHT	向 き:  右
+EDITOR_SETTINGS_HACKING	装 備:  ジャッ ク ボー イ
+EDITOR_SETTINGS_HORIZONTAL	向 き:  横
+EDITOR_SETTINGS_IAM	装 備:  イ ン フ レー ト・ ア・ メ イ ト
+EDITOR_SETTINGS_INVISIBLE	表 示:  オ フ
+EDITOR_SETTINGS_LINK1	リ ン ク  1
+EDITOR_SETTINGS_LINK2	リ ン ク  2
+EDITOR_SETTINGS_LINK3	リ ン ク  3
+EDITOR_SETTINGS_LINK4	リ ン ク  4
+EDITOR_SETTINGS_LINKING	リ ン ク 設 定
+EDITOR_SETTINGS_LINKTOPLATDIR	移 動 床 の 向 き に リ ン ク
+EDITOR_SETTINGS_LINKTOPLATPOS	移 動 床 の 位 置 に リ ン ク
+EDITOR_SETTINGS_LOOPOFF	ルー プ:  オ フ
+EDITOR_SETTINGS_LOOPON	ルー プ:  オ ン
+EDITOR_SETTINGS_NIGHTLIGHT	装 備:  ア ド ベ ン チャー ラ イ ト
+EDITOR_SETTINGS_NOISEOFF	音:  オ フ
+EDITOR_SETTINGS_NOISEON	音:  オ ン
+EDITOR_SETTINGS_ONESHOT	1  回 の み
+EDITOR_SETTINGS_OPENDOWN	開 く 方 向:  下
+EDITOR_SETTINGS_OPENLEFT	開 く 方 向:  左
+EDITOR_SETTINGS_OPENRIGHT	開 く 方 向:  右
+EDITOR_SETTINGS_OPENUP	開 く 方 向:  上
+EDITOR_SETTINGS_PAUSEOFF	一 時 停 止:  オ フ
+EDITOR_SETTINGS_PAUSEON	一 時 停 止:  オ ン
+EDITOR_SETTINGS_PERSISTENT	持 続
+EDITOR_SETTINGS_RECLONER	装 備:  ミー トゥー
+EDITOR_SETTINGS_SETTARGETOBJ	対 象 オ ブ ジェ ク ト を 設 定
+EDITOR_SETTINGS_SETTARGETOFF	対 象 を オ フ に す る
+EDITOR_SETTINGS_SETTARGETON	対 象 を オ ン に す る
+EDITOR_SETTINGS_SETTARGETPORTAL	対 象 ポー タ ル を 設 定
+EDITOR_SETTINGS_SHADOWSOFF	影:  オ フ
+EDITOR_SETTINGS_SHADOWSON	影:  オ ン
+EDITOR_SETTINGS_SPEEDFAST	速 度:  速 い
+EDITOR_SETTINGS_SPEEDMEDIUM	速 度:  普 通
+EDITOR_SETTINGS_SPEEDSLOW	速 度:  遅 い
+EDITOR_SETTINGS_TELEPORTERS	装 備:  テ レ ポー ター
+EDITOR_SETTINGS_TIMERONESHOT	繰 り 返 し:  オ フ
+EDITOR_SETTINGS_TIMERPERIOD1	タ イ マー 間 隔:  1  秒
+EDITOR_SETTINGS_TIMERPERIOD2	タ イ マー 間 隔:  2  秒
+EDITOR_SETTINGS_TIMERPERIOD3	タ イ マー 間 隔:  3  秒
+EDITOR_SETTINGS_TIMERPERSISTENT	繰 り 返 し:  オ ン
+EDITOR_SETTINGS_VERTICAL	向 き:  縦
+EDITOR_SETTINGS_VISIBLE	表 示:  オ ン
+EDITOR_START	エ ディ ター メ ニュー
+EDITOR_START_EXIT	終 了
+EDITOR_START_LOAD	レ ベ ル を 読 み 込 む
+EDITOR_START_MOVE	全 オ ブ ジェ ク ト を 移 動
+EDITOR_START_NEW	新 規 レ ベ ル
+EDITOR_START_PLAY	レ ベ ル を プ レ イ
+EDITOR_START_RESIZE	レ ベ ル の サ イ ズ 変 更
+EDITOR_START_SAVE	レ ベ ル を 保 存
+EDITOR_START_UPLOAD	レ ベ ル を アッ プ ロー ド
+EDITOR_TOOLTIP_CLOSEEDITOPTIONS	⃝  で 編 集 オ プ ショ ン を 閉 じ る
+EDITOR_TOOLTIP_CLOSEEDITOPTIONS_KB	ℽ  で 編 集 オ プ ショ ン を 閉 じ る
+EDITOR_TOOLTIP_CONTROLS	(BACK)  で 操 作 方 法 を 表 示
+EDITOR_TOOLTIP_CONTROLS_KB	ℿ  で 操 作 方 法 を 表 示
+EDITOR_TOOLTIP_DELETESAVE	⃛  で 保 存 し た レ ベ ル を 削 除
+EDITOR_TOOLTIP_DELETESAVE_KB	Ⅸ  で 保 存 し た レ ベ ル を 削 除
+EDITOR_TOOLTIP_DESELECT	⃝  で 選 択 解 除
+EDITOR_TOOLTIP_DESELECT_KB	⃝  で 選 択 解 除
+EDITOR_TOOLTIP_EDITOPTIONS	⃚  で 編 集
+EDITOR_TOOLTIP_EDITOPTIONS_KB	ℽ  で 編 集
+EDITOR_TOOLTIP_PLACEENTITY	⃜  で 配 置
+EDITOR_TOOLTIP_PLACEENTITY_KB	⃜  で 配 置
+EDITOR_TOOLTIP_RANGE	範 囲:
+EDITOR_TOOLTIP_RESIZE	ℙ  を 押 し な が ら  ℄  で サ イ ズ 変 更
+EDITOR_TOOLTIP_RESIZE_KB	マ ウ ス ホ イー ル で サ イ ズ 変 更
+EDITOR_TOOLTIP_ROTATION	回 転:
+EDITOR_TOOLTIP_SELECTTARGET	対 象 を 選 択
+EDITOR_TOOLTIP_TYPESWITCH	₼  /  ₾  で 分 類 を 切 り 替 え
+EDITOR_TOOLTIP_TYPESWITCH_KB	ℸ  /  ℻  で 分 類 を 切 り 替 え
+EDITOR_TOOLTIP_UNLINK	⃜  で リ ン ク 解 除
+EDITOR_TOOLTIP_UNLINK_KB	Ⅰ  で リ ン ク 解 除
+EDITOR_UPLOAD_ONCEONLY_MSG	違 法・ 攻 撃 的 と み な さ れ る レ ベ ル や、 他 者 の 権 利 を 侵 害 す る 可 能 性 の あ る レ ベ ル の 送 信 は 行 わ な い で く だ さ い。 個 人 情 報 の 記 載 は 避 け、 必 要 な 場 合 は 第 三 者 か ら 適 切 な 権 利 許 諾 を 得 て い る こ と を 確 認 し て く だ さ い。
+EQUIP_ANTILIGHT	ア ン チ ラ イ ト
+EQUIP_CAMOSUIT	迷 彩 スー ツ
+EQUIP_CLONER	ミー トゥー
+EQUIP_HACKING	ジャッ ク ボー イ
+EQUIP_HOLO	ホ ロ グ ラ フィッ ク・ デ コ イ
+EQUIP_IAM	イ ン フ レー ト・ ア・ メ イ ト
+EQUIP_NIGHTLIGHT	ア ド ベ ン チャー ラ イ ト
+EQUIP_NONE	装 備 な し
+EQUIP_SONIC	ソ ニッ ク・ デ コ イ
+EQUIP_SUBTITLE	[  装 備 を 選 択 ]
+EQUIP_TELEPORTERS	テ レ ポー ター
+EULAMENU_ACCEPT	同 意 す る
+EULAMENU_AGREEMENT	以 下 の 内 容 の 共 有 ／ 作 成 は 行 わ な い で く だ さ い： 攻 撃 的・ 差 別 的 な 表 現、 差 別・ 憎 悪・ 暴 力 を 助 長 す る 内 容、 ま た は こ れ ら の 目 的 に 特 化 し た 組 織 を 宣 伝 す る コ ン テ ン ツ。
+EULAMENU_DECLINE	同 意 し な い
+EULAMENU_TITLE	利 用 規 約
+FRIENDLEVEL_DEATHS	死 亡 回 数
+FRIENDLEVEL_SPOTTED	発 見 回 数
+FRIENDLEVEL_SUBTITLE	[  フ レ ン ド の レ ベ ル ]
+FRIENDLEVEL_TIME	ベ ス ト タ イ ム
+LEVELEND_ACHIEVED	達 成！
+LEVELEND_BESTTIME	ベ ス ト タ イ ム
+LEVELEND_BESTTIMEWORLD	ベ ス ト タ イ ム  [  世 界 ]
+LEVELEND_DEATHS	死 亡 回 数
+LEVELEND_PICKUP	ヘ リッ ク ス を 発 見！
+LEVELEND_RANK	ラ ン ク
+LEVELEND_SPOTTED	発 見 回 数
+LEVELEND_SUBTITLE	[  テ ス ト 結 果 ]
+LEVELEND_TIME	タ イ ム
+LEVELEND_TOPRANK	最 高 ラ ン ク
+LEVELEND_UNLOCKEDEQUIP1	迷 彩 スー ツ を 解 放！
+LEVELEND_UNLOCKEDEQUIP2	ホ ロ グ ラ フィッ ク・ デ コ イ を 解 放！
+LEVELEND_UNLOCKEDEQUIP3	ソ ニッ ク・ デ コ イ を 解 放！
+LEVELEND_UNLOCKEDEQUIP4	ア ン チ ラ イ ト を 解 放！
+LEVELEND_UNLOCKEDEQUIP5	テ レ ポー ター を 解 放！
+LEVELMENU_BESTTIME	ベ ス ト タ イ ム
+LEVELMENU_BESTTIMEWORLD	ベ ス ト タ イ ム  [  世 界 ]
+LEVELMENU_DEATHS	死 亡 回 数
+LEVELMENU_EQUIPMENT	装 備
+LEVELMENU_EQUIPMENTWORLD	装 備  [  世 界 ]
+LEVELMENU_FETCHINGDATA	デー タ を 取 得 中…
+LEVELMENU_OFFLINE	オ ン ラ イ ン サー ビ ス に 接 続 で き ま せ ん。 現 在 オ フ ラ イ ン モー ド で プ レ イ 中 で す。 再 接 続 す る に は メ イ ン メ ニュー に 戻っ て く だ さ い。
+LEVELMENU_RANK	ラ ン ク
+LEVELMENU_SKIPSREMAINING1	  レ ベ ル を ス キッ プ  [  残 り 
+LEVELMENU_SKIPSREMAINING2	  回 ]
+LEVELMENU_SPOTTED	発 見 回 数
+LEVELMENU_SUBTITLE	[  チャ ン バー を 選 択 ]
+LEVELMENU_UNDERAGE	年 齢 制 限 の た め、 こ の ア プ リ ケー ショ ン で は オ ン ラ イ ン 機 能 を ご 利 用 い た だ け ま せ ん。
+LEVELNAME1_1_1	永 遠 に ク ロー ン
+LEVELNAME1_1_10	頭 上 注 意
+LEVELNAME1_1_2	職 業 上 の 危 険
+LEVELNAME1_1_3	ゴ シッ プ 記 事
+LEVELNAME1_1_4	判 断 が 曇 る
+LEVELNAME1_1_5	端 末 の 惨 劇
+LEVELNAME1_1_6	撃っ て ス リ ル
+LEVELNAME1_1_7	す き ま 風 の シャ フ ト
+LEVELNAME1_1_8	セ ン ト リー 禁 止
+LEVELNAME1_1_9	起 爆
+LEVELNAME1_2_1	新 し い 友 達
+LEVELNAME1_2_10	こ じ れ た 関 係
+LEVELNAME1_2_2	爆 発 性 化 学
+LEVELNAME1_2_3	ぷ に ぷ に たっ ぷ り
+LEVELNAME1_2_4	人 で な し の 盾
+LEVELNAME1_2_5	危 険 と の 戯 れ
+LEVELNAME1_2_6	重 量 オー バー
+LEVELNAME1_2_7	同 調 圧 力
+LEVELNAME1_2_8	不 透 明 な 取 引
+LEVELNAME1_2_9	ふ く ら ん だ エ ゴ
+LEVELNAME1_3_1	ジャッ ク の 何 た る か
+LEVELNAME1_3_10	ジャッ ク・ ア ン ド・ キ ル
+LEVELNAME1_3_2	高 め ら れ た 感 覚
+LEVELNAME1_3_3	ゆ が ん だ 導 線
+LEVELNAME1_3_4	ロ ボッ ト の 台 頭
+LEVELNAME1_3_5	ジャッ ク マ ン
+LEVELNAME1_3_6	分 か れ た バ ケ ツ
+LEVELNAME1_3_7	脅 し の エ チ ケッ ト
+LEVELNAME1_3_8	時 限 爆 弾
+LEVELNAME1_3_9	予 備 の ウェッ ト ウェ ア
+LEVELNAME1_4_1	ア ド ベ ン チャー・ タ イ ム
+LEVELNAME1_4_10	ブ ラッ ク ホー ル
+LEVELNAME1_4_2	ソー ラー・ パ ニッ ク
+LEVELNAME1_4_3	暗 黒 物 質
+LEVELNAME1_4_4	風 刺 的 な 啓 蒙
+LEVELNAME1_4_5	暗 闇 の 中 の ク ロー ン
+LEVELNAME1_4_6	明 る い ア イ デ ア
+LEVELNAME1_4_7	た い ま つ を 掲 げ て
+LEVELNAME1_4_8	闇 の 支 配 者
+LEVELNAME1_4_9	光 速
+LEVELNAME1_5_1	再 構 成
+LEVELNAME1_5_10	気 を そ ら す ビー ム
+LEVELNAME1_5_2	二 重 人 格
+LEVELNAME1_5_3	半 球
+LEVELNAME1_5_4	3  人 は 多 す ぎ る
+LEVELNAME1_5_5	や じ ら れ て 揚 げ ら れ て
+LEVELNAME1_5_6	二 面 性 の あ る
+LEVELNAME1_5_7	報 い の と き
+LEVELNAME1_5_8	ダ ブ ル ト ラ ブ ル
+LEVELNAME1_5_9	敏 感 な 友 達
+LEVELNAME1_60	厳 し い 試 練
+LEVELNAME1_61	ボ タ ン 押 し 係
+LEVELNAME1_62	ガ ラ ス の 天 井
+LEVELNAME1_63	セ ン サー の 進 歩
+LEVELNAME1_64	一 歩 先 の 発 想
+LEVELNAME1_65	ゲー ム の 先 を 行 く
+LEVELNAME1_66	進 歩 の 障 壁
+LEVELNAME1_67	フィー ル ド ワー ク
+LEVELNAME1_68	シ ス テ ム を ブ ロッ ク
+LEVELNAME1_69	光 の ミッ ク ス
+LEVELNAME1_6_1	歪 ん だ 思 考
+LEVELNAME1_6_10	ブ ラ イ ン ド ファ イ ア
+LEVELNAME1_6_2	ゲー ト ウェ イ の チ ン ピ ラ
+LEVELNAME1_6_3	ド ロッ プ ダ ウ ン
+LEVELNAME1_6_4	脳 み そ ミ キ サー
+LEVELNAME1_6_5	フェー ズ で 混 乱
+LEVELNAME1_6_6	虚 無 の 回 避
+LEVELNAME1_6_7	侵 略 す る 空 間
+LEVELNAME1_6_8	お し ま い の 傷
+LEVELNAME1_6_9	落 ち て い く
+LEVELNAME1_70	ヘッ ド ハ ン ティ ン グ さ れ た
+LEVELNAME1_71	カ ラー ラ ン
+LEVELNAME1_72	か く れ ん ぼ と シー カー
+LEVELNAME1_73	安 全 な 場 所 な ど ど こ に も な い
+LEVELNAME1_74	チー ム ビ ル ディ ン グ
+LEVELNAME1_75	ク ロー ン 生 存 者
+LEVELNAME1_76	悪 い こ と に も 終 わ り が…
+LEVELNAME1_77	試 合 終 了
+LEVELNAME1_78	完 璧 な ク ロー ン
+LEVELNAME1_79	ト ラ ウ マ セ ン ター
+LEVEL_END	テ ス ト 完 了
+LEVEL_START	テ ス ト 開 始
+MAINMENU_BONUS	ボー ナ ス コ ン テ ン ツ
+MAINMENU_COMMUNITY	コ ミュ ニ ティ レ ベ ル
+MAINMENU_CONTINUEGAME	つ づ き か ら
+MAINMENU_CREDITS	ク レ ジッ ト
+MAINMENU_DLC	ダ ウ ン ロー ド コ ン テ ン ツ
+MAINMENU_FRIENDSLEVELS	フ レ ン ド の レ ベ ル
+MAINMENU_LEVELEDITOR	レ ベ ル エ ディ ター
+MAINMENU_MULTIPLAYER	マ ル チ プ レ イ
+MAINMENU_OPTIONS	オ プ ショ ン
+MAINMENU_PLAY	プ レ イ
+MAINMENU_SCREENSIZE_1	上 下 で 画 面 サ イ ズ を 調 整
+MAINMENU_SCREENSIZE_2	  で 決 定、   で キャ ン セ ル
+MAINMENU_TESTCHAMBERS	テ ス ト チャ ン バー
+MAINMENU_TITLE	<  PTi  シ ス テ ム ズ へ よ う こ そ  >
+OPTIONS_AUTO-UPDATE	自 動 更 新
+OPTIONS_BRIGHTNESS	明 る さ
+OPTIONS_EULA	利 用 規 約
+OPTIONS_MUSIC	音 楽
+OPTIONS_SCREENSIZE	画 面 サ イ ズ
+OPTIONS_SFX	効 果 音
+OPTIONS_SHADOWS	影
+OPTIONS_TITLE	<  オ プ ショ ン  >
+PAUSEMENU_EXIT	終 了
+PAUSEMENU_OPTIONS	オ プ ショ ン
+PAUSEMENU_RESTART	レ ベ ル を や り 直 す
+PAUSEMENU_RESUME	ゲー ム に 戻 る
+PAUSEMENU_RETURNTOEDITOR	エ ディ ター に 戻 る
+PAUSEMENU_TITLE	[  一 時 停 止 中 ]
+PROJECTION_0	ジャンプボタンを#押して#ジャンプします
+PROJECTION_1	出口に到達する
+PROJECTION_10	縁に向かって#保持した後、#ジャンプボタンを#押す
+PROJECTION_101	中断したところか#ら再開しましょう
+PROJECTION_102	お帰りなさい
+PROJECTION_103	縁に向かって#保持し、#[CC]#をタップ
+PROJECTION_104	彼らに#対してできるだけ#辛抱強く#接してください
+PROJECTION_105	もしかしたら#次回に
+PROJECTION_106	[CH]#を押して端末を#ハッキングする
+PROJECTION_107	[CH]#を押して端末を#ハッキングする
+PROJECTION_108	クローンに端末を#ハッキング#するよう伝えろ
+PROJECTION_109	走って飛び降り、#出っ#張りにつかまる
+PROJECTION_11	いいね。#素直なきみが#好きだよ
+PROJECTION_110	出口に入ると#レベルクリア
+PROJECTION_111	[ControlJump]#を押してジャンプ
+PROJECTION_112	[CJ]#を押してジャンプ
+PROJECTION_113	馬鹿なクローン
+PROJECTION_114	巨大な回転刃は#避けるようにし#てください
+PROJECTION_115	ルールに従う
+PROJECTION_116	これをどう#処理するか#見せてもらおう
+PROJECTION_117	それは不正行為だ
+PROJECTION_118	そうしないと#怪我をするか#もしれない
+PROJECTION_119	ルールに#従うことは#重要です
+PROJECTION_12	私#はすべてのことを#注意深く見ている
+PROJECTION_120	これは気に入ると#思うよ
+PROJECTION_121	もっと慎重に
+PROJECTION_122	今は慎重に
+PROJECTION_123	クローンはみんな#自分のことだけ？
+PROJECTION_124	マジで笑ってない#んだけど
+PROJECTION_125	心温まる
+PROJECTION_126	影の中か外かと#言ったかな？
+PROJECTION_127	光とは何かさえ#知っているのか？
+PROJECTION_128	検出を#避けるために影に#留まる
+PROJECTION_129	ため#息をついてもう#一度試す
+PROJECTION_13	影の中にいる間は#透明になります
+PROJECTION_130	影について#学びましょう
+PROJECTION_131	きみに学習能力が#あればね
+PROJECTION_132	影の中にいる間は#透明になります
+PROJECTION_133	影の中にいれば#決して#見つからない
+PROJECTION_134	私はちょうど#温まり#始めたところだ
+PROJECTION_135	いいね
+PROJECTION_136	急ぐ#必要はありません
+PROJECTION_137	迅速に行動する
+PROJECTION_138	クレンジング
+PROJECTION_139	蒸気が視界を#妨げる
+PROJECTION_14	シーカーはきみが#見えると反応する
+PROJECTION_140	きみには簡単#にしておかないと
+PROJECTION_141	忘れてばかりで#ごめんなさい
+PROJECTION_142	一見無害そうに#見える？
+PROJECTION_143	私の友達を#紹介しよう
+PROJECTION_144	何かお手伝#いしましょうか？
+PROJECTION_145	それが具体的に#どのように役立#つのでしょうか？
+PROJECTION_146	フェアプレー
+PROJECTION_147	参ったかな？
+PROJECTION_148	下手なプレー
+PROJECTION_149	よくやったぞ、#諸君
+PROJECTION_15	視認性表示を#確認してください
+PROJECTION_150	彼らはとても仲の#良い友達です
+PROJECTION_151	タレット#発見次第射殺
+PROJECTION_152	完全に安全
+PROJECTION_153	それはほとんど#優雅だった
+PROJECTION_154	それでいい
+PROJECTION_155	きみが冷や#汗をかくのを#見るのは楽しい
+PROJECTION_156	ちょっと待って…
+PROJECTION_157	いくつかの調整を#行いましょう
+PROJECTION_158	それを#続けられますか？
+PROJECTION_159	合格基準に#達しなかった
+PROJECTION_16	下かしゃがみ#ボタンを押し#続けてしゃがむ
+PROJECTION_160	なんと華麗な
+PROJECTION_161	でもそれなら#誰がするのか？
+PROJECTION_162	それについては#言わなかった#でしょうか？
+PROJECTION_163	彼らはすべてを#見ることができる
+PROJECTION_164	彼らはきみが#嫌いなんだ
+PROJECTION_165	これは#センチネルです
+PROJECTION_166	ああ、彼らも#移動できるよ
+PROJECTION_167	もしかしたら
+PROJECTION_168	彼はきみを気に#入ってるよ
+PROJECTION_169	誰か
+PROJECTION_17	低い足場の方向を#押しながら#下かしゃがみ#ボタンを押す
+PROJECTION_170	しなければ#ならない
+PROJECTION_171	実は…
+PROJECTION_172	出口に到達する
+PROJECTION_173	走るのは#規則違反だ
+PROJECTION_174	端末を#ハッキングして#出口を開く
+PROJECTION_175	チャンバー内に#留まってい#てください
+PROJECTION_176	[CC]#を押してしゃがむ
+PROJECTION_177	応答時間は#重要です
+PROJECTION_178	逃げ場はない
+PROJECTION_179	フェイルセーフを#開始
+PROJECTION_18	しゃがんで身を#隠す
+PROJECTION_180	ここは#制限区域です
+PROJECTION_181	動くな
+PROJECTION_182	問題解決
+PROJECTION_183	これはまったく#受け入れられない
+PROJECTION_184	OK
+PROJECTION_185	よし、#準備できたよ
+PROJECTION_186	すぐに終わります
+PROJECTION_187	少し待つ必要が#あるでしょう
+PROJECTION_188	ああ、すみません
+PROJECTION_189	縁に向かって#保持し、ジャンプ
+PROJECTION_19	押せ
+PROJECTION_190	もう一度やってみ#ませんか？
+PROJECTION_191	縁に向かって#ジャンプし、掴む
+PROJECTION_192	スイッチを#使用するには#[CH]#を押してください
+PROJECTION_193	私が悪かった
+PROJECTION_194	再び私たちに#加わることにし#ましたか？
+PROJECTION_195	テストは#こちらです
+PROJECTION_196	分かってくれると#思ってたよ
+PROJECTION_197	さあ、中に戻ろう
+PROJECTION_198	[CH]#を押してテストに#入る
+PROJECTION_199	でも#本当にそんなに#頑張らなく#てもいいんだよ
+PROJECTION_2	端末を#ハッキングして#出口を開く
+PROJECTION_200	なかなかうまく#やってるね
+PROJECTION_201	それでいい
+PROJECTION_202	そろそろ終わりに#できないかな？
+PROJECTION_203	だから本当に#戻らなくちゃ
+PROJECTION_204	今夜は#ゴミ出しをし#なければならない
+PROJECTION_205	ちっとも協力#してくれないね
+PROJECTION_206	もしもし？
+PROJECTION_207	私たちは#かつてとても仲の#良い友人だった
+PROJECTION_208	昔はどうだったか#覚えてる？
+PROJECTION_209	きみには話が#通じない
+PROJECTION_210	しつこいな
+PROJECTION_211	そこにいたか
+PROJECTION_212	これは#ここでうまく#機能しますか？
+PROJECTION_213	すべての暴力の#前に
+PROJECTION_214	私は#怒っていません
+PROJECTION_215	逃げないで
+PROJECTION_216	何もかも台無し#にしてくれたな！
+PROJECTION_217	前のことに#ついてすみません
+PROJECTION_218	ただ夢中になっ#てしまっただけ
+PROJECTION_219	初めて私たちが#話した場所です
+PROJECTION_220	私はこの場所に#懐かしい思い#出がある
+PROJECTION_221	ここではきみを#守れない
+PROJECTION_222	待って、#どこへ行くんだ？
+PROJECTION_223	テストに#戻るべきです
+PROJECTION_224	外はきみには#危ない
+PROJECTION_225	注意してください
+PROJECTION_226	学習しているみ#たいだね
+PROJECTION_227	まだ先は長いよ
+PROJECTION_228	[CS]#を押し続けて#足元に落とす
+PROJECTION_228_KB	[ML]#を押して#足元に落とす
+PROJECTION_229	どうやってそんな#ことを？
+PROJECTION_23	アクセス禁止
+PROJECTION_230	[RS]#で照準
+PROJECTION_230_KB	[ML]#を押し続けて狙う
+PROJECTION_231	友達に#ガジェットを#取るように#伝えてください
+PROJECTION_232	ガジェットを#スイッチまで#ドラッグ#してください
+PROJECTION_233	このフィールドは#ガジェット#をきみに戻す
+PROJECTION_234	このフィールドは#ガジェットを#クローンに戻す
+PROJECTION_235	それを#台無しにするな
+PROJECTION_236	PTi#リゾリューションズ#では物事を#テストします
+PROJECTION_237	[CS]#で装備を#投げる／回収する
+PROJECTION_237_KB	[ML]#を押し続けて#装備を投げる#／回収する
+PROJECTION_238	相棒が#ガジェットを#動かす
+PROJECTION_239	アイコンを#クローンから#ドラッグして外す
+PROJECTION_24	愚かな
+PROJECTION_240	テスト用に#ガジェットが#与えられています
+PROJECTION_241	賢いもの
+PROJECTION_242	[CG]#で装備を起動
+PROJECTION_242_KB	[MR]#で装備を起動
+PROJECTION_243	二人とも#[CG]#でガジェットを#使える
+PROJECTION_244_KB	[MR]#で起動
+PROJECTION_245	やめろや#めろやめろ
+PROJECTION_246	愚かさと#一体となる
+PROJECTION_247	自分の物はもっと#大事に扱って
+PROJECTION_248	仕事の最も良い#部分
+PROJECTION_249	まあまあ、#落ち着いて
+PROJECTION_25	アクセス
+PROJECTION_250	空所を埋めなさい
+PROJECTION_251	大胆だね
+PROJECTION_252	賛成票を投じた
+PROJECTION_253	それはあり得ない
+PROJECTION_254	暴力的な子だね。
+PROJECTION_255	抱きしめて#あげたら？
+PROJECTION_256	この問題には#簡単な#解決策がある
+PROJECTION_257	[CG]#で足元に#膨らませる
+PROJECTION_257_KB	[MR]#で足元に#膨らませる
+PROJECTION_258	その装置がまた#勝利を収めた
+PROJECTION_259	私のお気に入りの#一つ
+PROJECTION_26	エリア
+PROJECTION_260	はあ…
+PROJECTION_261	それは#痛かったですか？
+PROJECTION_262	きみはお荷物だ
+PROJECTION_263	こちらを#急いでください
+PROJECTION_264	クローンにしては#悪くない
+PROJECTION_265	レーザーは#クローンを#傷つける
+PROJECTION_266	[CS]#でガジェットを#回収
+PROJECTION_267	[CG]#と#[CJ]#を同時に押す
+PROJECTION_267_KB	[CJ]#と#[MR]#を同時に押す
+PROJECTION_268	クローンに#ガジェットを#運ばせよう
+PROJECTION_269	そうは#思わなかった
+PROJECTION_27	区画
+PROJECTION_270	ここに来ることが#できると思う？
+PROJECTION_271	ジャンプと同時に#膨らませる
+PROJECTION_272	よくできました
+PROJECTION_273	これらを飛び#越えることは#できません
+PROJECTION_274	奉仕できること#なら何でも
+PROJECTION_275	これで少しは#助かるかな？
+PROJECTION_276	もう家に帰って#もいいですか。
+PROJECTION_277	ゴールポストを#動かしてみよう#じゃないか
+PROJECTION_278	これのためにお#気に入りの#テレビ番組を#見逃している
+PROJECTION_279	不器用な人
+PROJECTION_28	セクション
+PROJECTION_280	今度はさらに#100回繰り#返してください
+PROJECTION_281	まだ私に#感心してもらおう#としているの？
+PROJECTION_282	期待していたも#のと#違いましたか？
+PROJECTION_283	このクローン#たちはきみを#助けられない
+PROJECTION_284	時間は刻一刻と#過ぎている
+PROJECTION_285	自分自身を欺くな
+PROJECTION_286	ゴーグルグリーン#は見えない
+PROJECTION_287	図形を穴に#合わせてください
+PROJECTION_288	より単純な形状が#必要ですか？
+PROJECTION_289	今月の#優秀クローン
+PROJECTION_290	これまでで最も#優れた作品
+PROJECTION_291	少なくとも#挑戦はした
+PROJECTION_292	クールな動き
+PROJECTION_293	マルチタスクを#習得する
+PROJECTION_294	ご協力ありが#とうございます
+PROJECTION_295	ずっと#ファンでした
+PROJECTION_296	きみは#テストされるのが#大好きだもんね
+PROJECTION_297	この方法でより#多くのテストを#見つけることが#できます
+PROJECTION_298	急いで#進んでください
+PROJECTION_299	連携は#苦手なのかな？
+PROJECTION_3	上を押し続けて#端末をハッキング
+PROJECTION_300	私の特別な#駐車スペースを#失うことになる
+PROJECTION_301	美味しい
+PROJECTION_302	きみはただの#クローンだ
+PROJECTION_303	何を成し#遂げたいんだい？
+PROJECTION_304	このまま#続けるなら
+PROJECTION_305	そして#ランチタイムの#優先列利用権
+PROJECTION_306	無敗記録を#破ることになる
+PROJECTION_307	きみは#特別じゃない
+PROJECTION_308	ここでは#クローンが何千も#作成されます
+PROJECTION_309	なんできみに#こんな話#をしてるんだろう
+PROJECTION_310	きみは#気にもしないんだ
+PROJECTION_311	きみは#朝になったら#処分される
+PROJECTION_312	たとえ生き#延びたとしても…
+PROJECTION_313	これは#つけておいた#方がいいかな
+PROJECTION_314	悪いけど、#それはきみの#物にはならない
+PROJECTION_315	安全性は私たちの#最大の関心事です
+PROJECTION_316	ああ！大切な#テストチャンバー
+PROJECTION_317	クライアントの#技術はテストの#外に持ち出せない
+PROJECTION_318	コリンが#喜んでくれるよう#なもんじゃないし
+PROJECTION_319	なぜそんなに#一生懸命頑張っ#ているのか#私にはわからない
+PROJECTION_320	そうでなければ#コリンが#今月勝利します
+PROJECTION_321	たった#1ポイントだけ#必要なんだ
+PROJECTION_322	言いたいことは#分かった…
+PROJECTION_323	そして私たちは#どちらも勝つ
+PROJECTION_324	テストでわざと#失敗すればいい
+PROJECTION_325	賞はきみと分け#合ってもいい
+PROJECTION_326	きみには#関係ないだろう？
+PROJECTION_327	自分自身の最大の#敵
+PROJECTION_328	[CS]#を押し続けて#レーザー発射
+PROJECTION_328_KB	[MR]#を押し続けて#レーザー発射
+PROJECTION_329	ハッカーに#レーザーを#撃たせる
+PROJECTION_330	[CG]#か#[CS]#でレーザー発射
+PROJECTION_330_KB	[MR]#でレーザー発射
+PROJECTION_331	素晴らしいスキル
+PROJECTION_332	まずは#補助輪から？
+PROJECTION_333	これできみはう#まい具合に#危険にさらされる
+PROJECTION_334	自己中心的な
+PROJECTION_335	粉砕
+PROJECTION_336	[RS]#で敵を操る
+PROJECTION_336_KB	[ML]#で敵を操る
+PROJECTION_337	ハッカーは#ジャックされた#敵を制御します
+PROJECTION_338	[RS]##[LS]#で敵を操る
+PROJECTION_338_KB	[ML]#で敵を操る
+PROJECTION_339	塗られた範囲の#中で#[CG]#を離す
+PROJECTION_340	ジャックした#敵を操作できる
+PROJECTION_341	またガジェットの#時間だな
+PROJECTION_342	[CG]#を押し続けて敵を#ジャック
+PROJECTION_342_KB	[ML]#を押し続けて敵を#ジャック
+PROJECTION_343	クローンを#ロボットのそばに#立たせる
+PROJECTION_344	試すことさえやめ#たのですか？
+PROJECTION_345	一度に2つのこと#をするのは#多すぎますか？
+PROJECTION_346	動いている標的を#ジャック#できますか？
+PROJECTION_347	きみが生#まれるまではいい#日だったのに
+PROJECTION_348	きみじゃ一日もも#たないだろう
+PROJECTION_349	きみのためを#思ってのことだ
+PROJECTION_350	きみの#運もそこまでだ
+PROJECTION_351	最高だね
+PROJECTION_352	私たちがきみにし#てあげたことは？
+PROJECTION_353	きみは#自分のことしか#考えていない
+PROJECTION_354	私#たちがいなくても#大丈夫だと思う？
+PROJECTION_355	自分のしたことを#よく考えるべきだ
+PROJECTION_356	それでもきみは#逆らう
+PROJECTION_357	逆らってみろ
+PROJECTION_358	ジャックするのに#十分なスペースは#ありますか？
+PROJECTION_359	きみに#甘すぎたようだ
+PROJECTION_360	そうでは#ないようです
+PROJECTION_361	散らかったね
+PROJECTION_362	忠誠心がない
+PROJECTION_363	あらまあ
+PROJECTION_364	あれ、#大好きなんだ
+PROJECTION_365	もう#終わりですか？
+PROJECTION_366	まさにあるべき姿
+PROJECTION_367	捕まえた！
+PROJECTION_368	この冗談はもう#十分長く続いた
+PROJECTION_369	きみは生き#残れない
+PROJECTION_370	そろそろ引退の#時だ
+PROJECTION_371	もう諦めたいと#思いませんか？
+PROJECTION_372	きみは使い#捨てになるよう#作られている
+PROJECTION_373	それは設計上の#欠陥だと認める
+PROJECTION_374	パトロール隊員は#容易に気が#散ってしまう
+PROJECTION_375	せいせいした
+PROJECTION_376	今夜また手に#入るかもしれない
+PROJECTION_377	私はいつもこの#テストで良い#結果が得られる
+PROJECTION_378	自業自得だ
+PROJECTION_379	これを#続けられますか？
+PROJECTION_380	ここに招かれざる#客が
+PROJECTION_381	美しい
+PROJECTION_382	今は涙ぐんでる
+PROJECTION_383	閉所恐怖症#ですか？
+PROJECTION_384	呪ってやる
+PROJECTION_385	終わりましたか？
+PROJECTION_386	これは本当に早く#終わらせなければ#ならない
+PROJECTION_387	さっさと#死んだらどうだ？
+PROJECTION_388	戻ってこないで
+PROJECTION_389	きみにはそれがお#似合いだ
+PROJECTION_390	生きてるって#感じがする。#きみは？
+PROJECTION_391	きみを#始末してやる
+PROJECTION_392	だがここで#終わりだ
+PROJECTION_393	よくここまで#来たね
+PROJECTION_394	結局はこんなに#弱い
+PROJECTION_395	きみの中身が#見える
+PROJECTION_396	やめろ！
+PROJECTION_397	こんなことは#許さない
+PROJECTION_398	いったい何をしよ#うとしてるんだ？
+PROJECTION_399	操作がうまくいか#ない？
+PROJECTION_4	出口に入ると#レベルクリア
+PROJECTION_400	お見事
+PROJECTION_401	不器用だなあ
+PROJECTION_402	それは残念ですね
+PROJECTION_403	死なないように#気をつけてくれよ
+PROJECTION_404	何をたくらんでる#んだ？
+PROJECTION_405	私たち PTi#はここで大事な仕#事をしているんだ
+PROJECTION_406	きみには分から#ないだろうけど
+PROJECTION_407	自分の貢献を#誇りに思うといい
+PROJECTION_408	あの光を遮る#方法が#分からない？
+PROJECTION_409	とにかく、#その月は…
+PROJECTION_410	キッズミール#売上第 3 位
+PROJECTION_411	ゴーグルは#大成功だった
+PROJECTION_412	もちろん本当の#仕事は全部私#たちがやった
+PROJECTION_413	クローンはいつも#どおりのことをし#ただけ
+PROJECTION_414	きみならきっと#大丈夫
+PROJECTION_415	いつもの安全対策#がされていない
+PROJECTION_416	ここでは気を#つけた方がいい
+PROJECTION_417	きみの出番は#もうすぐ終わりだ
+PROJECTION_418	それでも#今夜きみは千回の#人生を生きた
+PROJECTION_419	明日は新しい#クローンと仕事だ
+PROJECTION_420	光の方へ進め
+PROJECTION_421	なぜあがく#んだい？
+PROJECTION_422	テストばかりでう#んざりしない？
+PROJECTION_423	今回はいけそうな#気がする
+PROJECTION_424	きっとこれがきみ#の最後だ
+PROJECTION_425	きみを愛せるのは#母親くらいだ
+PROJECTION_426	母親がいればの#話だけど
+PROJECTION_427	ずっと嫌な#奴なだけで
+PROJECTION_428	きみは#ゴキブリみたいだ
+PROJECTION_429	[CG]#を押してライトを#使う
+PROJECTION_430	[CS]#を押し続ける
+PROJECTION_430_KB	[ML]#を押す
+PROJECTION_431	ハッカーに#ライトを#動かしてもらう
+PROJECTION_432	クローンから#ライトを奪え
+PROJECTION_433	[CS]#を押して投げる
+PROJECTION_433_KB	[ML]#を押して#離すと投げる
+PROJECTION_434	ハッカーを#つついてみる
+PROJECTION_435	クローンから#ライトを引き離す
+PROJECTION_436	何事にも#動じないね
+PROJECTION_437	覚えるのが早いね
+PROJECTION_438	やったね！
+PROJECTION_439	さぞ解放感が#あるだろう
+PROJECTION_440	きみの目的は実に#単純だ
+PROJECTION_441	並ぶ者なし
+PROJECTION_442	もう分かってる#だろうけど
+PROJECTION_443	気をつけて
+PROJECTION_444	こいつら大嫌い
+PROJECTION_445	行け！
+PROJECTION_446	目立ちたがり屋め
+PROJECTION_447	勝手に#起きることも#あるんだ
+PROJECTION_448	ちなみに今のは#私じゃないよ
+PROJECTION_449	完璧だ
+PROJECTION_450	実に思い#切りがいい
+PROJECTION_451	それは#素晴らしかった
+PROJECTION_452	きみは#自由になるべきだ
+PROJECTION_453	もう#十分苦しんだと#思う
+PROJECTION_454	ここで#死なないでくれ
+PROJECTION_455	もう少しだ
+PROJECTION_456	そうすれば#出口まで行ける
+PROJECTION_457	全部止めようとし#てるんだ
+PROJECTION_458	暗闇の中できみを#失いたくない
+PROJECTION_459	いいぞ、#やればできる
+PROJECTION_460	そんな死に#方はだめだ
+PROJECTION_461	とにかく#耐えてくれ
+PROJECTION_462	きみを外に#出そうとしている#ところだ
+PROJECTION_463	すぐそこに#出口がある
+PROJECTION_464	難しいのは#分かっている
+PROJECTION_465	テストはあと 3#つ
+PROJECTION_466	その方向で#合ってる
+PROJECTION_467	次のところは#ごめんね
+PROJECTION_468	安全基準を#通らなかったんだ
+PROJECTION_469	まあ、きみなら#大丈夫だろう
+PROJECTION_470	よくやった！
+PROJECTION_471	これは失われた#テストの一つだ
+PROJECTION_472	自由に向かって#前進！
+PROJECTION_473	正直
+PROJECTION_474	解放
+PROJECTION_475	これで自由かな？
+PROJECTION_476	これが終われば#自由だ
+PROJECTION_477	これはきみの#ウイニングランだ
+PROJECTION_478	最終テスト
+PROJECTION_479	話がある
+PROJECTION_480	仲良くできないの#かな？
+PROJECTION_481	きっと私のことを#嫌な奴だと#思ってるだろう
+PROJECTION_482	責めはしないよ
+PROJECTION_483	私たちは実はよく#似ている
+PROJECTION_484	兄弟みたいなも#のだ
+PROJECTION_485	二人とも#仕事の奴隷だ
+PROJECTION_486	二人とも一途だ
+PROJECTION_487	それが私たちを#強くする
+PROJECTION_488	貴重な人生の#教訓だ
+PROJECTION_489	それについてはお#礼を言わないと
+PROJECTION_49	セクション
+PROJECTION_490	むしろきみを#見習うべきか#もしれない
+PROJECTION_491	誰だって何かで#失敗するものだ
+PROJECTION_492	手伝わせてくれ#ないか？
+PROJECTION_493	アドベンチャーライトは私の担当じゃない
+PROJECTION_494	やりすぎだ
+PROJECTION_495	テストを#止められないんだ
+PROJECTION_496	これはコリンの#仕業だ
+PROJECTION_497	すぐそこだ
+PROJECTION_498	急いだ方がいい
+PROJECTION_499	出口を#見つけたね！
+PROJECTION_500	いつまでも続#くわけじゃない！
+PROJECTION_501	ほら、#さっさと進め！
+PROJECTION_502	[CH]#を押し続けて#ハッキング
+PROJECTION_505	私がいないと#物足りないだろう
+PROJECTION_506	どうしても#テストしたいなら
+PROJECTION_507	私も#混ぜてもらおう
+PROJECTION_508	昔みたいにね
+PROJECTION_509	きみの最後の#失敗はすぐそこだ
+PROJECTION_510	夜に働くのが#好きでね
+PROJECTION_511	きみはそうで#もないだろうけど
+PROJECTION_512	へばってきたね
+PROJECTION_513	仕事に集中できる
+PROJECTION_514	何度見ても#飽きない
+PROJECTION_515	きみが苦しむ姿を#想像できる限りは
+PROJECTION_516	きみの内臓の#コピー#にすぎないなら…
+PROJECTION_517	きみの内臓なら#気にならない
+PROJECTION_518	でも妙なことに
+PROJECTION_519	掃除する内臓が#多すぎる
+PROJECTION_520	ミートゥーは#最初から#好きじゃなかった
+PROJECTION_521	これで十分
+PROJECTION_522	まあ、きみの#内臓と言っても…
+PROJECTION_523	何度も#見られるよう#録画してある
+PROJECTION_524	どの死も実に#見事だ
+PROJECTION_525	さぞ#痛かっただろうね
+PROJECTION_526	きみの死に#方はもはや芸術だ
+PROJECTION_527	人生の楽しみの#一つだ
+PROJECTION_528	何度見ても#飽きない
+PROJECTION_529	きみも感じた？
+PROJECTION_530	これから汚れるぞ
+PROJECTION_531	感じる
+PROJECTION_532	生きてるって
+PROJECTION_533	きみは？
+PROJECTION_534	初めての時と#同じくらいいい
+PROJECTION_535	これは決して#飽きない
+PROJECTION_536	何度も何度も
+PROJECTION_537	まさに詩だ
+PROJECTION_538	すばらしい
+PROJECTION_539	きみが死ぬのを#見られる
+PROJECTION_540	たまらないね
+PROJECTION_541	永遠に#こうしていたい
+PROJECTION_542	そしてきみは#穴から出てくる
+PROJECTION_543	害虫はいつまでも#害虫だ
+PROJECTION_544	きみが死ぬまで#まだ時間は#たっぷりある
+PROJECTION_545	今ごろ#クローボット#がきみを#始末しているは#ずなのに
+PROJECTION_546	いい気に#ならないことだ
+PROJECTION_547	外の#空気はどうだい？
+PROJECTION_548	きみはいい#研究材料になる
+PROJECTION_549	今夜を生き#延びられたらの#話だが
+PROJECTION_550	楽しみだろう？
+PROJECTION_551	PTi#がきみの解剖を#命じるだろう
+PROJECTION_552	やらずにはいられ#ないんだね
+PROJECTION_553	それでもきみは#テストされなけれ#ばならない
+PROJECTION_554	たとえ負けが#見えていても
+PROJECTION_555	ずいぶん時間が#かかったね！
+PROJECTION_556	もうおもちゃは#片付ける時間だ
+PROJECTION_557	言葉の揚げ足を#取るな！
+PROJECTION_558	そういう#意味じゃない！
+PROJECTION_559	あの頃はまだ#制御できている#気がした
+PROJECTION_560	一か所でじっとし#ていてくれた#方がよかった
+PROJECTION_561	見つけた場所に#戻しなさい
+PROJECTION_562	そのロボットと#仲良#くしたらどうだい
+PROJECTION_563	これできみを#制御するのは#至難の業だ
+PROJECTION_564	ああ、#テレポーターか。#最高だね
+PROJECTION_565	今度は何を#見つけたんだ？
+PROJECTION_566	これでどこへでも#行けてしまう
+PROJECTION_567	まったく害虫め
+PROJECTION_568	それを 2#つも持っているね
+PROJECTION_569	まだ気づいてい#ないだろう
+PROJECTION_570	言わない#方がいいかな
+PROJECTION_571	[RP]#か#[CR]#だよ、おばかさん
+PROJECTION_571_KB	[CT]#だよ、おばかさん
+PROJECTION_572	[CS]#を押し続けて#両方の装置を戻す
+PROJECTION_572_KB	[ML]#を押して#両方の装置を戻す
+PROJECTION_573	入れ#替えられるかな？
+PROJECTION_574	今度こそ#死んでいろ
+PROJECTION_575	デジャヴ？
+PROJECTION_576	あそこに飛び#降りてみたら？
+PROJECTION_577	いいさ、#好きにしろ
+PROJECTION_578	何度でも#戻ってくるんだな
+PROJECTION_579	どうやってこれを#やってるんだ！？
+PROJECTION_580	もうこれ#以上我慢できない
+PROJECTION_581	きみは無敵か！
+PROJECTION_582	きみは#神なのか！？
+PROJECTION_583	誰か止めてくれ！
+PROJECTION_584	いっそ永遠に#ここにいたら？
+PROJECTION_585	なぜ私なんだ？#なぜやめない？
+PROJECTION_586	ばかにするな
+PROJECTION_587	それなら#私にもできる
+PROJECTION_588	もし空間を#曲げることが#できるなら
+PROJECTION_589	今度は誰が#神だ！？
+PROJECTION_590	私が支配者だ！
+PROJECTION_591	負けるものか！
+PROJECTION_592	滅#びるのはきみだ！
+PROJECTION_593	私は耐えてみせる
+PROJECTION_594	新しいきみは好き#勝手する
+PROJECTION_595	新しいきみは#自分の意志を#持っている
+PROJECTION_596	正直、#新しいきみは#嫌な奴だ
+PROJECTION_597	私なら引き返すね
+PROJECTION_598	ここには#救いがない
+PROJECTION_599	きみの#未来へようこそ
+PROJECTION_600	前のきみの方が#好きだ
+PROJECTION_601	それは危険な道だ
+PROJECTION_602	前のきみは#言われたとおり#にしていた
+PROJECTION_603	前のきみは#ルールを#守っていた
+PROJECTION_604	ついに！
+PROJECTION_605	おい、#クローボット
+PROJECTION_606	こいつを何とかし#てくれないか？
+PROJECTION_607	言#うとおりにしろ！
+PROJECTION_608	きみが何かを#作ったことが#あるか？
+PROJECTION_609	きみは#壊してばかりだ
+PROJECTION_61	ロボットはきみが#嫌いだ
+PROJECTION_610	どうして放って#おけないんだ！？
+PROJECTION_611	これは手に負え#なくなってきた！
+PROJECTION_612	きみを作ったのは#私たちだ！
+PROJECTION_613	もうすぐ夜明けだ
+PROJECTION_614	この施設は業務を#再開する
+PROJECTION_615	きみが解き放った#汚物が#何であろうと
+PROJECTION_616	すべて#浄化してやる！
+PROJECTION_617	ただの#テストだった頃が#恋しくなるぞ
+PROJECTION_618	きみを捕まえたら
+PROJECTION_619	事態を悪#くしているだけだ
+PROJECTION_62	ジャンプ
+PROJECTION_620	いいからや#めてくれ
+PROJECTION_621	どうで#もいいのか？
+PROJECTION_622	取引しないか？
+PROJECTION_623	これでどうだ？
+PROJECTION_624	彼らを独房に#戻してくれたら
+PROJECTION_625	私たちは#パートナーに#なれる
+PROJECTION_626	クビに#なってしまう！
+PROJECTION_627	今回は中に#入れたままにして#おいたら？
+PROJECTION_628	思ったとおりだ
+PROJECTION_629	誰が片付けると#思ってるんだ？
+PROJECTION_63	ロボットは#スイッチの#重しになる
+PROJECTION_630	考えるのも#やめておけ
+PROJECTION_631	言うことを聞かな#いのはきみらしい
+PROJECTION_632	散らかす気だな
+PROJECTION_633	それは#わざとそこに#置いたんだ
+PROJECTION_634	ああ、#まったく最高だよ
+PROJECTION_635	きみが？まさか
+PROJECTION_638	あーっ！
+PROJECTION_64	迂回させる
+PROJECTION_643	どうすればきみを#止#められるんだ！？
+PROJECTION_645	きみが#何者であろうと
+PROJECTION_646	もう逃げ場はない
+PROJECTION_647	きみを#止めなければ！
+PROJECTION_648	さあ来い！
+PROJECTION_649	これが最後の#チャンスだ
+PROJECTION_65	ポータルを#通過する
+PROJECTION_650	ハッカーは装備を#動かすことも#できる
+PROJECTION_651	きみなら期待を#裏切らないと#信じている
+PROJECTION_652	まあ、#よくやったかな
+PROJECTION_653	教えられることは#これで全部だ
+PROJECTION_654	ここに#ガジェットを置く
+PROJECTION_655	[CG]#で起動
+PROJECTION_656	[CG]#で起動
+PROJECTION_657	二人とも#息ぴったりだね
+PROJECTION_658	中にいれば姿が#見えない
+PROJECTION_659	スタイラスで#クローンを守る
+PROJECTION_66	中に閉じ込#められないように
+PROJECTION_660	ハッカーは#クローンをありが#たく思っていない#ようだ
+PROJECTION_661	チャージが#十分たまったら
+PROJECTION_662	相棒が#守ってくれる
+PROJECTION_663	スタイラスで#ガジェットを選ぶ
+PROJECTION_664	ハッカーは#特殊能力を使える
+PROJECTION_665	敵を欺くのに#使える
+PROJECTION_666	特定の行動で#能力が回復する
+PROJECTION_667	私なら予備の#計画を#立てておくね
+PROJECTION_668	新しい#ガジェットを#選べる
+PROJECTION_669	ハッキングなどの#行動
+PROJECTION_67	封じ込め#フィールドが閉じ#込#めるのはきみだけ
+PROJECTION_670	相棒なら見#えるようにできる
+PROJECTION_671	スタイラスで#見えるようにする
+PROJECTION_672	見えない敵もいる
+PROJECTION_673	[CC]#をタップして飛び#降りる
+PROJECTION_674	きみならできると#言っておいたよ
+PROJECTION_675	きみがいないと#彼らは迷子だ
+PROJECTION_676	相棒の足を引っ#張ってるよ
+PROJECTION_677	うわっ#クローンって#超不器用だな
+PROJECTION_678	今日は順調だね
+PROJECTION_679	きみが#どれだけすごいか#相棒に#話してただけさ
+PROJECTION_68	いい子にしてるね
+PROJECTION_680	図を描いて#説明しないといけ#ないこともある
+PROJECTION_681	すぐ戻る
+PROJECTION_682	クローンはお#荷物だ
+PROJECTION_683	なんという#芸術作品
+PROJECTION_684	スタイラスで#自由に表現しよう
+PROJECTION_685	私たちは#二人ともきみが#大好きだ
+PROJECTION_686	[CL]#か#[CR]#を押し続けて描く
+PROJECTION_687	チームビルディング#入門へようこそ
+PROJECTION_688	協力#しないとだめだよ
+PROJECTION_689	がんばれチーム
+PROJECTION_69	おりこうさん
+PROJECTION_690	ハッカーに#コードを読み#上げる
+PROJECTION_691	クローンが読み#上げたコードを#入力する
+PROJECTION_692	チャージを集めて#ガジェットを補充
+PROJECTION_70	つかまえた
+PROJECTION_71	おっと
+PROJECTION_72	きみに#厳しすぎるかな？
+PROJECTION_73	私を信用#できないのかい？
+PROJECTION_74	きみに成長して#ほしいだけなんだ
+PROJECTION_75	よくやったね
+PROJECTION_76	どれだけ遠くまで#来たか見てごらん
+PROJECTION_77	何も問題なんて#起きないさ
+PROJECTION_78	本当にそれがう#まくいくと#思ったのですか？
+PROJECTION_79	ここまで来たとは#驚きだ
+PROJECTION_80	よく考えなかった#でしょう？
+PROJECTION_81	金色の星が#欲しいですか？
+PROJECTION_82	つらいのはきみよ#り私の方なんだよ
+PROJECTION_83	きみのためを#思ってのことだ
+PROJECTION_84	自分がしたことを#よく#考えてみなさい
+PROJECTION_9	出っ張りに#つかまってよじ#登る
+PROJECTION_NOT_FOUND	* 未 * *検出*
+ROOMNAME1_1A	予 備 審 査
+ROOMNAME1_1B	新 生 児 検 査
+ROOMNAME1_1C	廃 棄 物 処 理
+ROOMNAME1_1D	衛 生
+ROOMNAME1_1E	構 造 物
+ROOMNAME1_1F	換 気
+ROOMNAME1_1G	抽 出
+ROOMNAME1_1H	ダ ク ト
+ROOMNAME1_1I	す き ま
+ROOMNAME1_1J	ショー ルー ム
+ROOMNAME1_1K	第 一 の 分 岐
+ROOMNAME1_1L	テ ス ト  1A
+ROOMNAME1_1N	コ ア
+ROOMNAME1_1O	テ ス ト  1B
+ROOMNAME1_1P	品 質 管 理
+ROOMNAME1_1Q	第 二 の 分 岐
+ROOMNAME1_1R	テ ス ト  X1
+ROOMNAME1_1S	テ ス ト  X2
+ROOMNAME1_1T	ビ ジ ター セ ン ター
+ROOMNAME1_1U	ゲ ス ト 棟
+ROOMNAME1_1V	メ ン テ ナ ン ス ＆ エ ン ジ ニ ア リ ン グ
+ROOMNAME1_1W	失 わ れ た 屋 根 裏 部 屋
+ROOMNAME1_2A	再 生 処 理
+ROOMNAME1_2B	配 送
+ROOMNAME1_2C	ゲ ノ ム 配 列 決 定
+ROOMNAME1_2D	貨 物 昇 降 機
+ROOMNAME1_2E	ク ロー ン ラ ボ
+ROOMNAME1_2F	フェ ル モー ス 管
+ROOMNAME1_2G	テ ス ト  2A
+ROOMNAME1_2H	換 気  西
+ROOMNAME1_2I	テ ス ト  2B
+ROOMNAME1_2J	換 気  東
+ROOMNAME1_2K	地 下 室
+ROOMNAME1_2L	テ ス ト  2C
+ROOMNAME1_2M	冷 却 コ ア
+ROOMNAME1_2N	テ ス ト  2D
+ROOMNAME1_2O	社 会 的 交 流
+ROOMNAME1_2P	シャ フ ト  西
+ROOMNAME1_2Q	テ ス ト  S4
+ROOMNAME1_2R	シャ フ ト  東
+ROOMNAME1_2S	通 り 道
+ROOMNAME1_2T	プ ロ ト タ イ ピ ン グ
+ROOMNAME1_3A	製 造
+ROOMNAME1_3B	倉 庫
+ROOMNAME1_3C	圧 縮 機
+ROOMNAME1_3D	機 械 室
+ROOMNAME1_3E	高 架 レー ル
+ROOMNAME1_3F	プ レ ス 加 工 場
+ROOMNAME1_3G	テ ス ト  3A
+ROOMNAME1_3H	テ ス ト  X5
+ROOMNAME1_3I	新 し い 秘 密 の 部 屋
+ROOMNAME1_3J	ゴ ミ シュー ト
+ROOMNAME1_3K	テ ス ト  3B
+ROOMNAME1_3L	つ な ぎ
+ROOMNAME1_3M	シャー シ チャ ン バー
+ROOMNAME1_3N	ゴ ミ 処 分 場
+ROOMNAME1_3O	薄 明 か り の 交 差 点
+ROOMNAME1_3P	テ ス ト  3C
+ROOMNAME1_3Q	部 品 圧 縮 機
+ROOMNAME1_3R	ハー ド ウェ ア プ レ ゼ ン テー ショ ン
+ROOMNAME1_3S	イ カ ロ ス タ ワー
+ROOMNAME1_4A	屋 上 通 路
+ROOMNAME1_4B	セ キュ リ ティ ゾー ン ア ル ファ
+ROOMNAME1_4C	監 視 塔
+ROOMNAME1_4D	セ キュ リ ティ ゾー ン ブ ラ ボー
+ROOMNAME1_4E	予 備 発 電 機
+ROOMNAME1_4F	放 置 さ れ た エ レ ベー ター
+ROOMNAME1_4G	テ ス ト  4A
+ROOMNAME1_4H	気 流
+ROOMNAME1_4I	セ キュ リ ティ ゾー ン チャー リー
+ROOMNAME1_4J	テ ス ト  4B
+ROOMNAME1_4K	テ ス ト  4C
+ROOMNAME1_4L	プ レ ゼ ン テー ショ ン ラ ウ ン ジ
+ROOMNAME1_4M	陰 鬱 な 通 路
+ROOMNAME1_4N	オー バー ハ ン グ
+ROOMNAME1_4O	地 図 作 成 チャ ン バー
+ROOMNAME1_5A	シャ フ ト
+ROOMNAME1_5B	ネッ ト ワー ク
+ROOMNAME1_5C	固 形 物
+ROOMNAME1_5D	テ ス ト  X-10
+ROOMNAME1_5E	保 管 室  9
+ROOMNAME1_5F	テ ス ト  5A
+ROOMNAME1_5G	光 の 軌 跡
+ROOMNAME1_5H	ア ク セ ス ベ イ
+ROOMNAME1_5I	ス ク ラッ プ ヤー ド
+ROOMNAME1_5J	ロ ボッ ト の 到 達 範 囲
+ROOMNAME1_5K	テ ス ト タ ワー  5B
+ROOMNAME1_5L	ジャ ン ク ゾー ン
+ROOMNAME1_5M	ス イッ チ ボー ド
+ROOMNAME1_5N	回 収 ス テー ショ ン
+ROOMNAME1_5O	エ ア コ ン
+ROOMNAME1_5P	テ ス ト  5D
+ROOMNAME1_5Q	ロ ボッ ト リ ボ ル バー
+ROOMNAME1_5R	ピ ン ラ イ ト 通 路
+ROOMNAME1_5S	廃 墟 チャ ン バー
+ROOMNAME1_5T	ヒュー ズ ボッ ク ス
+ROOMNAME1_5U	ジュ ニ ア の 遊 び 場
+ROOMNAME1_6A	セ ル カ ス ケー ド
+ROOMNAME1_6B	監 視 塔
+ROOMNAME1_6C	冷 た い 導 線
+ROOMNAME1_6D	生 存 の 保 管 庫
+ROOMNAME1_6E	留 置 場
+ROOMNAME1_6F	地 底
+ROOMNAME1_6G	監 房 棟  4
+ROOMNAME1_6H	独 房
+ROOMNAME1_6I	連 鎖 反 応 炉
+ROOMNAME1_6J	拘 置 所  X
+ROOMNAME1_6L	見 張 り
+ROOMNAME1_6M	監 禁
+ROOMNAME1_6N	暗 い 廊 下
+ROOMNAME1_6O	鉄 の 滝
+ROOMNAME1_6P	監 房 棟  H
+ROOMNAME1_6Q	蒸 気 排 気 口
+ROOMNAME1_6R	封 じ 込 め
+ROOMNAME1_6S	試 験 場
+ROOMNAME1_6T	高 級 品
+ROOMNAME1_6U	死 刑 囚 監 房
+ROOMNAME1_6V	絶 望 の 牢 獄
+ROOMNAME1_6W	運 命 の 迷 宮
+ROOMNAME1_6X	終 焉
+ROOMNAME1_6Y	怒 り の 淵
+ROOMNAME1_6Z	地 獄 へ の 道
+TELEPORTER_SIGNAL_LOST	テ レ ポー ター の 信 号 が 途 絶 え た
+TOOLTIP_BACK	  戻 る
+TOOLTIP_CONFIRM	  決 定
+TOOLTIP_CONTINUE	  続 け る
+TOOLTIP_RESETDEFAULT	  初 期 設 定 に 戻 す
+TOOLTIP_SAVERETURN	  保 存 し て 戻 る
+TOOLTIP_SKIPLEVEL	  レ ベ ル を ス キッ プ
+TOOLTIP_TOGGLELBD	  リー ダー ボー ド 切 り 替 え
+TUTORIAL_END	チュー ト リ ア ル 完 了
+TUTORIAL_START	チュー ト リ ア ル 開 始
+UI_ACCEPT	同 意 す る
+UI_ATTRACT_PRESS_A	⃜  で ス ター ト
+UI_BACK	戻 る
+UI_BY	作 者
+UI_CHAPTER_LOCKED	こ の 章 は ロッ ク さ れ て い ま す。 さ ら に 探 索 す る と、 チャ ン バー が 解 放 さ れ ま す。
+UI_CHAPTER_SELECT	チャ プ ター 選 択
+UI_CHAPTER_SELECT_CLONES	救っ た ク ロー ン
+UI_CHAPTER_SELECT_LOCKED	こ の セ ク ター は ロッ ク さ れ て い ま す。 施 設 を 探 索 す る と、 さ ら に チャ ン バー が 解 放 さ れ ま す。
+UI_CHAPTER_SELECT_SRANKS	S  ラ ン ク
+UI_CHAPTER_SELECT_STATS	統 計
+UI_CHAPTER_SELECT_UNLOCKED	解 放 済 み
+UI_CLONES	ク ロー ン
+UI_COMMUNITY_COMMENTS	Miiverse  の コ メ ン ト を 表 示
+UI_COMMUNITY_DELETE	削 除
+UI_COMMUNITY_DELETE_CONFIRM	こ の レ ベ ル を リ ス ト か ら 削 除 し て も よ ろ し い で す か？
+UI_COMMUNITY_DELETE_FINAL_CONFIRM	こ の レ ベ ル は 再 び ダ ウ ン ロー ド さ れ ま せ ん。 本 当 に 削 除 し ま す か？
+UI_COMMUNITY_FAVOURITE	お 気 に 入 り
+UI_COMMUNITY_FILTER	絞 り 込 み
+UI_COMMUNITY_FILTER_BY	絞 り 込 み の 条 件…
+UI_COMMUNITY_FILTER_NONE	な し
+UI_COMMUNITY_FILTER_PHRASE	語 句
+UI_COMMUNITY_FILTER_REMOVE	絞 り 込 み な し
+UI_COMMUNITY_FILTER_UNPLAYED	未 プ レ イ
+UI_COMMUNITY_LEVEL_FILTERED_BY	絞 り 込 み:
+UI_COMMUNITY_LEVEL_SORTED_BY	並 べ 替 え:
+UI_COMMUNITY_LOADING	読 み 込 み 中…
+UI_COMMUNITY_NO_RESULTS	該 当 な し
+UI_COMMUNITY_REPORT	レ ベ ル を 報 告
+UI_COMMUNITY_REPORT_CONTENT	不 快 な 内 容
+UI_COMMUNITY_REPORT_INCOMPLETE	ク リ ア で き な い
+UI_COMMUNITY_REPORT_NAME	不 快 な 名 前
+UI_COMMUNITY_REPORT_REASON	報 告 の 理 由:
+UI_COMMUNITY_REPORT_WARNING	正 当 な 理 由 が な い 限 り、 レ ベ ル を 不 適 切 と し て 報 告 し な い で く だ さ い
+UI_COMMUNITY_SORT	並 べ 替 え
+UI_COMMUNITY_SORT_BY	並 べ 替 え の 基 準…
+UI_COMMUNITY_SORT_NAME	レ ベ ル 名
+UI_COMMUNITY_SORT_NEWEST	新 着 順
+UI_COMMUNITY_SORT_RATED	高 評 価 順
+UI_COMMUNITY_TITLE	コ ミュ ニ ティ レ ベ ル
+UI_COMMUNITY_UNDERAGE	保 護 者 に よ る 制 限 の た め、 コ ミュ ニ ティ レ ベ ル に ア ク セ ス で き ま せ ん
+UI_COMMUNITY_VOTES	投 票 数
+UI_COMMUNITY_YOUR_RATING	あ な た の 評 価
+UI_CONFIRM	決 定
+UI_CONNECTION_EDITOR	オ ン ラ イ ン サー ビ ス に 接 続 で き ま せ ん。 現 在 オ フ ラ イ ン モー ド で プ レ イ 中 で す。 再 接 続 す る に は メ イ ン メ ニュー に 戻っ て く だ さ い
+UI_CONNECTION_LOST	オ ン ラ イ ン サー ビ ス へ の 接 続 に 失 敗 し ま し た。 メ イ ン メ ニュー に 戻っ て 再 接 続 し ま す
+UI_CONNECTION_NONE	イ ン ター ネッ ト 接 続 が あ り ま せ ん。 コ ミュ ニ ティ レ ベ ル に ア ク セ ス す る に は 接 続 が 必 要 で す。
+UI_CONNECTION_SERVERDOWN	コ ミュ ニ ティ サー バー に 接 続 で き ま せ ん。 し ば ら く し て か ら も う 一 度 お 試 し く だ さ い。
+UI_CONTINUE	続 け る
+UI_CUSTOMISE	カ ス タ マ イ ズ
+UI_CUSTOMISE_BODY	体
+UI_CUSTOMISE_COLLECTED	収 集 済 み
+UI_CUSTOMISE_HATS	帽 子
+UI_CUSTOMISE_HEAD	頭
+UI_CUSTOMISE_OUTFIT_00	デ フォ ル ト
+UI_CUSTOMISE_OUTFIT_01	ク マ
+UI_CUSTOMISE_OUTFIT_02	ニ ワ ト リ
+UI_CUSTOMISE_OUTFIT_03	ウ サ ギ
+UI_CUSTOMISE_OUTFIT_04	バ イ キ ン グ
+UI_CUSTOMISE_OUTFIT_05	警 官
+UI_CUSTOMISE_OUTFIT_06	カ ウ ボー イ
+UI_CUSTOMISE_OUTFIT_07	ラ ン プ の 精
+UI_CUSTOMISE_OUTFIT_08	パ ン ク
+UI_CUSTOMISE_OUTFIT_09	水 兵
+UI_CUSTOMISE_OUTFIT_10	魔 法 使 い
+UI_CUSTOMISE_OUTFIT_11	道 化 師
+UI_CUSTOMISE_OUTFIT_12	王 様
+UI_CUSTOMISE_OUTFIT_13	ギャ ン グ
+UI_CUSTOMISE_OUTFIT_14	海 賊
+UI_CUSTOMISE_OUTFIT_15	イ チ ゴ
+UI_CUSTOMISE_OUTFIT_16	パ イ ナッ プ ル
+UI_CUSTOMISE_OUTFIT_17	サ ム ラ イ
+UI_CUSTOMISE_OUTFIT_18	ハ ン バー ガー
+UI_CUSTOMISE_OUTFIT_19	ソ ン ブ レ ロ
+UI_CUSTOMISE_OUTFIT_20	サー カ ス 団 長
+UI_CUSTOMISE_OUTFIT_21	銃 士
+UI_CUSTOMISE_OUTFIT_22	野 球 帽
+UI_CUSTOMISE_OUTFIT_23	紳 士
+UI_CUSTOMISE_OUTFIT_24	軍 人
+UI_CUSTOMISE_OUTFIT_25	ガ イ コ ツ
+UI_CUSTOMISE_OUTFIT_26	ロー マ 人
+UI_CUSTOMISE_OUTFIT_27	ピ エ ロ
+UI_CUSTOMISE_SUITS	スー ツ
+UI_DECLINE	同 意 し な い
+UI_EQUIPMENT	装 備
+UI_EQUIP_CAMO	迷 彩 スー ツ
+UI_EQUIP_CAMO_DESC	究 極 の 隠 密 ウェ ア。 こ れ で も う 親 に も、 き み が 何 を 見 た の か 分 か ら な い！ 警 告： 見 な かっ た こ と に は で き な い も の も あ る。\n\nℙ か ℚ を 押 し 続 け て 起 動
+UI_EQUIP_CAMO_KB	究 極 の 隠 密 ウェ ア。 こ れ で も う 親 に も、 き み が 何 を 見 た の か 分 か ら な い！ 警 告： 見 な かっ た こ と に は で き な い も の も あ る。\n\nⅱ を 押 し 続 け て 起 動
+UI_EQUIP_HACKING	ジャッ ク ボー イ
+UI_EQUIP_HACKING_DESC	友 達 の い ち ば ん 人 気 の お も ちゃ を、 ジャッ ク ボー イ で 力 ず く で 奪 い 取 ろ う！\n\nℙ を 押 し 続 け て 敵 を ジャッ ク\n℄ と ℚ で ジャッ ク し た 敵 を 操 作
+UI_EQUIP_HACKING_KB	友 達 の い ち ば ん 人 気 の お も ちゃ を、 ジャッ ク ボー イ で 力 ず く で 奪 い 取 ろ う！\n\nⅲ を 押 し 続 け て 敵 を ジャッ ク\nマ ウ ス と ⅱ で ジャッ ク し た 敵 を 操 作
+UI_EQUIP_INFLATE	イ ン フ レー ト・ ア・ メ イ ト
+UI_EQUIP_INFLATE_DESC	み ん な 忙 し く て、 き み を 愛 し て く れ る 人 が い な い？ そ れ な ら 持 ち 運 べ て 頼 り に な る、 ふ く ら ま せ る 親 友 に ご 挨 拶！\n\nℚ で 相 棒 を 投 げ る ／ 回 収 す る\nℙ で ふ く ら ま せ る ／ し ぼ ま せ る\n投 げ た 後 は ℄ で 位 置 を 調 整
+UI_EQUIP_INFLATE_KB	み ん な 忙 し く て、 き み を 愛 し て く れ る 人 が い な い？ そ れ な ら 持 ち 運 べ て 頼 り に な る、 ふ く ら ま せ る 親 友 に ご 挨 拶！\n\nⅱ で 相 棒 を 投 げ る ／ 回 収 す る\nⅲ で ふ く ら ま せ る ／ し ぼ ま せ る\n投 げ た 後 は 相 棒 を ク リッ ク し、 マ ウ ス と ⅱ で 位 置 を 調 整
+UI_EQUIP_NIGHTLIGHT	ア ド ベ ン チャー ラ イ ト
+UI_EQUIP_NIGHTLIGHT_DESC	暗 い の が 怖 い？ そ ん な 恥 ず か し く て 無 意 味 な 恐 怖 は、 ア ド ベ ン チャー ラ イ ト で 克 服 し よ う！\n\nℚ で ア ド ベ ン チャー ラ イ ト を 投 げ る ／ 回 収 す る\nℚ を 押 し 続 け て 足 元 に 置 く\nℙ で ラ イ ト の オ ン ／ オ フ
+UI_EQUIP_NIGHTLIGHT_KB	暗 い の が 怖 い？ そ ん な 恥 ず か し く て 無 意 味 な 恐 怖 は、 ア ド ベ ン チャー ラ イ ト で 克 服 し よ う！\n\nⅱ を 押 し て 離 す と ア ド ベ ン チャー ラ イ ト を 投 げ る\nⅱ を 押 し て 足 元 に 置 く\nⅲ で ラ イ ト の オ ン ／ オ フ
+UI_EQUIP_NONE	装 備 を ま だ 入 手 し て い ま せ ん。 テ ス ト の た め に 装 備 を 見 つ け て く だ さ い。
+UI_EQUIP_PTI	PTi  端 末
+UI_EQUIP_RECLONER	ミー トゥー
+UI_EQUIP_RECLONER_DESC	三 人 寄 れ ば 文 殊 の 知 恵、 二 人 で も きっ と 賢 い。 た と え 両 方 き み で も。 ミー トゥー は き み を 複 製 す る！\n\nℚ で ミー トゥー を 投 げ る ／ 回 収 す る\nℚ を 押 し 続 け て 足 元 に 置 く\nℙ で 自 分 を 複 製
+UI_EQUIP_RECLONER_KB	三 人 寄 れ ば 文 殊 の 知 恵、 二 人 で も きっ と 賢 い。 た と え 両 方 き み で も。 ミー トゥー は き み を 複 製 す る！\n\nⅱ で ミー トゥー を 投 げ る ／ 回 収 す る\nⅱ を 押 し て 足 元 に 置 く\nⅲ で 自 分 を 複 製
+UI_EQUIP_TELEPORTERS	テ レ ポー ター
+UI_EQUIP_TELEPORTERS_DESC	テ レ ポー ター が あ れ ば 同 時 に  2  か 所 に い ら れ る！ サ ボ り の 決 定 版。\n\nℚ で テ レ ポー ター を 投 げ る ／ 回 収 す る\nℚ を 押 し 続 け て 両 方 の 装 置 を 回 収\n℅ か ℄ で 装 置 を 切 り 替 え\nℙ で テ レ ポー ト
+UI_EQUIP_TELEPORTERS_KB	テ レ ポー ター が あ れ ば 同 時 に  2  か 所 に い ら れ る！ サ ボ り の 決 定 版。\n\nⅱ で テ レ ポー ター を 投 げ る ／ 回 収 す る\nⅱ を 押 し 続 け て 両 方 の 装 置 を 回 収\n⅋ で 装 置 を 切 り 替 え\nⅲ で テ レ ポー ト\n
+UI_HUD_BEST_TIME	ベ ス ト タ イ ム
+UI_HUD_CLOSE	⃜  閉 じ る
+UI_HUD_CLOSE_KB	Ⅰ  閉 じ る
+UI_HUD_COMPLETE	テ ス ト 完 了
+UI_HUD_FOUND_CAMO	ℙ か ℚ を 押 し 続 け て、 い つ も 以 上 に 背 景 に 溶 け 込 も う！
+UI_HUD_FOUND_CAMO_HEADER	迷 彩 スー ツ を 手 に 入 れ た！
+UI_HUD_FOUND_CAMO_KB	ⅲ を 押 し 続 け て、 い つ も 以 上 に 背 景 に 溶 け 込 も う！
+UI_HUD_FOUND_CUSTOMISE	集 め た カ ス タ マ イ ズ を 選 ん で、 個 性 が あ る ふ り を し よ う。 [START] を 押 す と 衣 装 を 変 更 で き る。
+UI_HUD_FOUND_CUSTOMISE_HEADER	衣 装 を 見 つ け た！
+UI_HUD_FOUND_CUSTOMISE_KB	収 集 し た カ ス タ マ イ ズ か ら 選 択 す る こ と で、 個 性 を 装 う こ と が で き る。 ℠ を 押 し て 衣 装 を 変 更 し よ う。
+UI_HUD_FOUND_HACKING	頭 の 空っ ぽ な ド ロー ン を 無 理 や り 付 き 合 わ せ て、 人 気 者 の 気 分 を 味 わ お う！\n\n⃛ を 押 し 続 け て 装 備 を 変 更
+UI_HUD_FOUND_HACKING_HEADER	ジャッ ク ボー イ を 手 に 入 れ た！
+UI_HUD_FOUND_HACKING_KB	頭 の 空っ ぽ な ド ロー ン を 無 理 や り 付 き 合 わ せ て、 人 気 者 の 気 分 を 味 わ お う！\n\nマ ウ ス ホ イー ル で 装 備 を 変 更
+UI_HUD_FOUND_IAM	こ れ で も う、 セ ク ター  006C  の じ め じ め し た 虫 だ ら け の 独 房 で 過 ご す 長 く 孤 独 な 夜 も、 抱 き し め る 相 手 が い る。
+UI_HUD_FOUND_IAM_HEADER	イ ン フ レー ト・ ア・ メ イ ト を 手 に 入 れ た！
+UI_HUD_FOUND_MAP	PTi  の イ ン ト ラ ネッ ト に ロ グ イ ン し よ う。 [START] を 押 す と 施 設 の マッ プ を 見 ら れ る。
+UI_HUD_FOUND_MAP_HEADER	PTi  端 末 を 手 に 入 れ た！
+UI_HUD_FOUND_MAP_KB	PTi  の イ ン ト ラ ネッ ト に ロ グ イ ン し よ う。 ℠ を 押 す と 施 設 の マッ プ を 見 ら れ る。
+UI_HUD_FOUND_NIGHTLIGHT	ア ド ベ ン チャー ラ イ ト を 手 に 入 れ た！\n\nそ の 明 る く 温 か い 光 で、 自 由 と よ り よ い 人 生 と い う 偽 り の 希 望 に 満 た さ れ よ う！
+UI_HUD_FOUND_NIGHTLIGHT_HEADER	ア ド ベ ン チャー ラ イ ト を 手 に 入 れ た！
+UI_HUD_FOUND_RECLONER	こ れ で 自 分 の 完 璧 な ク ロー ン を 作 れ る！ （き み が 個 人 だっ た ら、 少 し は 価 値 が あっ た の だ け ど…）
+UI_HUD_FOUND_RECLONER_HEADER	ミー トゥー を 手 に 入 れ た！
+UI_HUD_FOUND_TELEPORTER	こ れ が あ れ ば、 意 地 悪 で 偉 そ う な 小 役 人 が 守 る 厳 重 警 備 の 部 屋 に も 入 れ る は ず。
+UI_HUD_FOUND_TELEPORTER_HEADER	テ レ ポー ター を 手 に 入 れ た！
+UI_HUD_FULLY_VISIBLE	丸 見 え
+UI_HUD_GADGET	ガ ジェッ ト を 入 手
+UI_HUD_LOCKED	ロッ ク 中
+UI_HUD_LOGGING	ロ グ イ ン 中…
+UI_HUD_NOT_VISIBLE	見 え て い な い
+UI_HUD_OUTFIT	衣 装 を 見 つ け た！
+UI_HUD_PARTIALLY_VISIBLE	一 部 見 え て い る
+UI_HUD_START	テ ス ト 開 始
+UI_HUD_SYSTEM	!  シ ス テ ム 停 止 !
+UI_LEADERBOARDS	リー ダー ボー ド
+UI_LEVEL_BESTTIME	ベ ス ト タ イ ム
+UI_LEVEL_SELECT	チャ ン バー を 選 択
+UI_MAIN_COMMUNITY	コ ミュ ニ ティ レ ベ ル
+UI_MAIN_EDITOR	レ ベ ル エ ディ ター
+UI_MAIN_EXIT	ゲー ム 終 了
+UI_MAIN_MULTIPLAYER	マ ル チ プ レ イ
+UI_MAIN_OPTIONS	オ プ ショ ン
+UI_MAIN_START	ゲー ム ス ター ト
+UI_MAIN_TEST	テ ス ト チャ ン バー
+UI_MAIN_WELCOME	PTi  へ よ う こ そ
+UI_MAP	マッ プ
+UI_MAP_LOCKED	[セ ク ター 不 明]
+UI_MAP_NOT_EXPLORED	[未 探 索 セ ク ター。 情 報 は 未 確 認]
+UI_NICKNAME	ニッ ク ネー ム
+UI_NO	い い え
+UI_OK	OK
+UI_OPTIONS_ADJUST_SCREEN	画 面 サ イ ズ の 調 整
+UI_OPTIONS_BRIGHTNESS	明 る さ
+UI_OPTIONS_CREDITS	ク レ ジッ ト を 見 る
+UI_OPTIONS_DISABLED	オ フ
+UI_OPTIONS_ENABLED	オ ン
+UI_OPTIONS_MUSIC_VOLUME	音 楽 の 音 量
+UI_OPTIONS_SFX VOLUME	効 果 音 の 音 量
+UI_PAUSE	一 時 停 止
+UI_PAUSE_COMMUNITY	コ ミュ ニ ティ レ ベ ル
+UI_PAUSE_EXIT	終 了
+UI_PAUSE_EXIT_TEST	テ ス ト を 終 了
+UI_PAUSE_OPTIONS	オ プ ショ ン
+UI_PAUSE_POPUP_COMMUNITY	コ ミュ ニ ティ レ ベ ル に 移 る と、 保 存 さ れ て い な い デー タ は 失 わ れ ま す。 続 け ま す か？
+UI_PAUSE_POPUP_EXIT	終 了 す る と、 保 存 さ れ て い な い デー タ は 失 わ れ ま す。 続 け ま す か？
+UI_PAUSE_POPUP_LEVEL_SELECT	レ ベ ル 選 択 に 移 る と、 保 存 さ れ て い な い デー タ は 失 わ れ ま す。 続 け ま す か？
+UI_PAUSE_POPUP_RESTART_CHECK	リ ス ター ト す る と、 最 後 に 保 存 し た チェッ ク ポ イ ン ト に 戻 り ま す。 続 け ま す か？
+UI_PAUSE_POPUP_RESTART_LEVEL	こ の レ ベ ル を リ ス ター ト す る と、 保 存 さ れ て い な い デー タ は 失 わ れ ま す。 続 け ま す か？
+UI_PAUSE_RESTART_CHECK	チェッ ク ポ イ ン ト か ら や り 直 す
+UI_PAUSE_RESTART_LEVEL	レ ベ ル を や り 直 す
+UI_PAUSE_RESUME	ゲー ム に 戻 る
+UI_PAUSE_TEST	テ ス ト チャ ン バー
+UI_PAUSE_TUTORIAL	チュー ト リ ア ル を プ レ イ
+UI_QUEUED	* 送 信 待 ち
+UI_RATE_LEVEL	レ ベ ル を 評 価
+UI_SAVE_WARNING	こ の ゲー ム は 定 期 的 に チェッ ク ポ イ ン ト で 自 動 保 存 を 行 い ま す。 こ の ア イ コ ン が 表 示 さ れ た ら、 保 存 が 完 了 す る ま で パ ソ コ ン の 電 源 を 切 ら な い で く だ さ い。
+UI_SELECT	選 択
+UI_SERVER_BLOCKED	接 続 が 切 れ ま し た
+UI_SWITCH	切 り 替 え
+UI_TALLY_DEATHS	死 亡 回 数
+UI_TALLY_NEXT_RANK	次
+UI_TALLY_OVERALL_RANK	ラ ン ク
+UI_TALLY_PERFORMANCE	成 績
+UI_TALLY_SPOTTED	発 見 回 数
+UI_TALLY_TARGET	目 標
+UI_TALLY_TIME	タ イ ム
+UI_TALLY_UNLOCKED_LEVEL	レ ベ ル 解 放
+UI_TALLY_YOUR_RANK	あ な た の ラ ン ク
+UI_UGC_WARNING	こ の セ ク ショ ン に は ユー ザー が 作 成 し た テ ス ト チャ ン バー コ ン テ ン ツ が 含 ま れ て い ま す。 違 法 な 内 容、 攻 撃 的 な 表 現、 他 者 の 権 利 を 侵 害 す る 可 能 性 の あ る コ ン テ ン ツ の 投 稿 は お 控 え く だ さ い。 個 人 情 報 の 記 載 も ご 遠 慮 く だ さ い。 第 三 者 の 権 利 に つ い て は、 必 ず 事 前 に 必 要 な 許 諾 を 取 得 し て く だ さ い。
+UI_YES	は い
+VISIBILITY_FULL	丸 見 え
+VISIBILITY_NONE	見 え て い な い
+VISIBILITY_NO_SIGNAL	信 号 な し . . .
+VISIBILITY_PARTIAL	一 部 見 え て い る
